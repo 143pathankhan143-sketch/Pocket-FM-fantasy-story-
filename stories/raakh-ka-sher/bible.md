@@ -1,0 +1,157 @@
+# Series Bible — राख का शेर
+
+> Single source of truth. Har episode likhne se pehle padho. Story text Devanagari mein; planning notes Hinglish mein.
+
+---
+
+## 0. Series Snapshot
+- **Series title (Hindi):** राख का शेर
+- **Series slug:** `raakh-ka-sher`
+- **Logline:** दीपनगर का सबसे कमजोर लड़का और शहर का सबसे कमजोर Creature। लेकिन जिस रात आर्यन के गुरु का कत्ल होता है, कातिल का चेहरा बिल्कुल आर्यन जैसा होता है, और राख जैसा दिखने वाला नन्हा अंश असल में पाँचों तत्वों का शेर निकलता है।
+- **Story type:** Underdog Fantasy + Murder Mystery + Courtroom Drama + Mirror Realm Thriller
+- **Core emotion:** "Jise sab kamzor samajhte hain, wahi andar se sabse mazboot hai."
+- **Promo line:** हर आत्मा का एक जीवित रूप होता है। कुछ आग उगलते हैं, कुछ आसमान में उड़ते हैं। और कुछ, राख में छिपकर अपनी बारी का इंतजार करते हैं।
+- **Hero age:** 18+ (आर्यन 19)। **Romance:** halka, slow-burn, Ep 25 ke baad shuru, Ep 60 ke baad khulkar (clean, guideline-safe).
+
+## 1. Originality Check
+Sample route (Reference 02) se farq:
+1. Hero ka creature missing nahi hai. Aryan Dud hai, aur uska bond ek aise creature se banta hai jo uske saath paida nahi hua (duniya mein namumkin maana jaata hai).
+2. Kahani soul theft se nahi, guru ke qatl se shuru hoti hai, aur qatil hero ka hi aaina-roop (mirror double) hai.
+3. Pehli nayi duniya ek creature adaalat hai (courtroom drama), battle location nahi.
+4. Villain chori nahi karta: aaina-lok bachane ki majboori aur soye creatures ka badla, do alag motivations.
+Avoided patterns: academy nahi, tournament arc nahi (Bond Day mela sirf Ep 1 ka setting), dragon/wolf main creature nahi, power cost memory loss nahi, chosen-one prophecy nahi (power earned hai, consent se milti hai).
+
+## 2. World
+
+**दीपनगर (starting city):** Har insaan ke janam ke saath uska Soul Creature janam leta hai. Creature ki taakat se izzat, kaam aur shaadi tak tay hoti hai. Creatures ki halki roshni se shehar raat mein jagmagata hai, isliye naam Deepnagar.
+- **Dud:** jiske saath koi creature paida na ho. Bayi kalaai par matmaili **राख की पट्टी** bandhi jaati hai. Achha kaam, padhai, dosti, sab mushkil.
+- **Bond Registry:** har janam aur bond ka record rakhti hai. Jis creature ka insaan mar jaaye, use 7 raaton tak hirasat mein rakhti hai. 7 raaton mein naya bond na bane toh creature **नींद के पत्थर** mein hamesha ke liye sula diya jaata hai.
+- **Bond Day:** saalana mela, naujawan apne creatures ki taakat dikhate hain.
+- Kanoon: (1) creature sirf apne janam-saathi se bond karta hai; (2) Dud kabhi bond nahi bana sakta; (3) mare hue insaan ka creature kisi aur ko nahi chun sakta. Aryan aur Ansh teeno tod dete hain.
+
+**Territories (academy ke bahar):**
+| Territory | Laws | Dangers | Emotional stakes | Episodes |
+|---|---|---|---|---|
+| हरितवन (Jungle ki Adaalat) | Creatures ka raaj; insaan mehmaan; creature ki gawahi insaan se bhaari; koi insaan creature ko force nahi kar sakta | Adaalat ki saza: bond kaat dena; jungle ke jeev insaanon par bharosa nahi karte | Aryan ko saabit karna hai ki Ansh ne use khud chuna | 26–40 |
+| आईना लोक (Mirror Realm) | Har insaan ka ulta roop; samay aur pehchaan ulat sakti hai; wahan ka sooraj hamari duniya ka pratibimb hai aur bujh raha hai | Paar jaane par pehchaan ghulne lagti hai; senapati ki sena | Aryan ka saamna apne hi andhere roop se | 41–55 |
+| स्वप्नदेश (Dream Land) | Neend ke pattharon mein band creatures ki chetna yahan jaagti hai; rani निद्रा ka raaj | Soye creatures ka gussa; jagne wala har creature duniya ka santulan bigaadta hai | Insaanon ka diya dard; kya badla jaayaz hai? | 56–70 |
+
+## 3. Magic System Rules
+- **Soul Bond:** janam ke saath banta hai. Trust badhne se shared power badhti hai.
+- **Aryan ki chhupi khasiyat ("खाली घर"):** Aryan ki aatma mein ek khaali jagah hai. Wo ek aise creature se bond kar sakta hai jo uske saath paida nahi hua, lekin sirf **creature ki apni marzi** se. Zabardasti kabhi nahi.
+- **Shared Power:** bond ke baad Aryan Ansh ki power thodi der ke liye use kar sakta hai. Training ke bina control nahi.
+- **Synchronization:** dono milkar woh karte hain jo akele mumkin nahi.
+- **Realm Power:** har nayi duniya mein training aur wahan ke creatures ke bharose se ek naya tattva jaagta hai.
+- **Bond weak ho / bharosa toote:** element ulta padta hai (backfire); dono ko dard.
+- **Bina creature ke insaan:** bekaar nahi. Aryan tez dimaag, Raghu Baba ki kahaniyon ka gyaan, chupke se raasta dhoondhna aur logon ko padhna jaanta hai.
+
+### Ansh ke tattva (power ladder)
+| Level | Episodes | Unlock | Trigger / training | Cost / limit |
+|---|---|---|---|---|
+| 1. Soul Sensing | 1–10 | Ansh ki yaadein aur ehsaas mehsoos karna; mann mein awaaz | Pehla sparsh, Ep 1 | Bina chahe yaadein aati hain, sar dard |
+| 2. Shared Ability: **अग्नि** | 7–25 | Ansh doosri aag "pee" sakta hai, phir Aryan haath par chhoti lau | Khatre mein bharosa | Aag ke baad Aryan ka badan barf jaisa thanda; kaanpna |
+| 3. Synchronization + **जल** | 26–40 | Paani ki dhaar, aag aur paani ki dhundh-dhaal | Haritvan mein jungle ke jeevon ka bharosa | Paani ke baad bukhaar jaisi garmi; dono saath chalaaye toh backfire |
+| 4. Realm Awakening: **वायु** + **पृथ्वी** | 41–70 | Hawa ki dhaar (Aaina Lok), mitti ki deewar (Swapndesh) | Har realm ki training | Har naye tattva ke saath shared pain badhta hai |
+| 5. Exceptional Bond: **आकाश** | 71–100 | Paanchon tattva ka santulan; Ansh ka asli Prism Lion roop | Poora bharosa aur tyaag | Ek baar mein poori shakti: Aryan kai din behosh; Ep 96–99 mein badi keemat |
+
+**Element rule:** Har tattva use karne ke baad Aryan ka shareer uske ulte tattva ki taraf jaata hai (aag ke baad thand, paani ke baad sookhi garmi, hawa ke baad saans phoolna, mitti ke baad shareer bhaari). Ansh ke zakhm ka dard Aryan bhi mehsoos karta hai (Shared Pain). Har 10 episode mein ek tangible reminder.
+
+**Mirror rule (Ep 41+):** Aaina Lok mein har baar paar jaane par Aryan doosre Aryan ki ek aadat le aata hai aur apni ek aadat chhod aata hai (Identity Erosion).
+
+## 4. Gateways / Portals
+| Journey | Episode | Kyun | Key | Return risk | Kya milta hai |
+|---|---|---|---|---|---|
+| दीपनगर → हरितवन | 25–26 | Registry Aryan ko gair-kanooni bond ke liye saza dena chahti hai; sirf jungle ki adaalat creature ki marzi ko maanti hai | Raghu Baba ka chhupa **गवाह द्वार** symbol + Ansh ki ijaazat + Ansh ki aag ki keemat | Mukadma haare toh bond kaat diya jaayega | Ansh ki marzi ka saboot, jal tattva, qatil ka aaine se aane ka clue |
+| हरितवन → आईना लोक | 40–41 | Qatil ka raasta pakadna | Gawah creature ki yaad + thehra paani + raat | Har crossing par pehchaan ghulna | Doosre Aryan ka sach, vayu tattva |
+| आईना लोक → स्वप्नदेश | 55–56 | Senapati rani Nidra ke saath milkar soye creatures jagana chahta hai | Neend ke patthar ki chabi + soye creature ki ijaazat | Neend mein phans jaana | Ansh ka itihaas, prithvi tattva |
+| स्वप्नदेश → दीपनगर (final) | 70–100 | Saare gates ek saath khulne wale hain | Paanchon tattva ka santulan | Bond khona | Final resolution |
+
+## 5. Hero
+- **Naam:** आर्यन, 19 saal. Anaath. Raghu Baba ka sahayak (saamaan uthana, laalten jalana).
+- **Personality:** chupchaap sehne wala, tez dimaag, kahaniyon ka shauqeen, doosron ke liye khade hone wala. **Flaw:** khud ko bekaar maanna; madad maangne mein jhijhak.
+- **Wound:** janam se Dud. Ek hi apna tha, Raghu Baba, aur unki maut uske saamne hoti hai.
+- **Want:** Raghu Baba ka qatil pakadna, khud ko begunah saabit karna, Ansh ko neend ke patthar se bachana.
+- **Need:** ye samajhna ki taakat kisi ko baandhkar nahi, bharose se milti hai; aur ki wo kabhi "adhoora" tha hi nahi.
+- **Obstacle:** Registry ka kanoon, Adhikari Gajendra, qatil jo uska hi chehra pehenta hai, uski apni kamzori.
+- **Stakes:** Ansh hamesha ke liye so jaayega; Aryan ko qatl ki saza.
+- **Sacrifice (ant mein):** Ansh ko apne paas baandhne ki ichchha chhodna; Ep 96–99 mein apni badi shakti ka hissa.
+- **Entry point:** Failed status (Dud) + Soul theft attempt + qatl.
+- **Secret power:** "खाली घर" bond (Reference 01 Zone 5: Proxy/Shared Power + Lost Legacy hints). Avoid: instant poori shakti.
+- **First unlock:** Ep 1 (Soul Sensing: Ansh ki yaad), Ep 7–10 (pehli chhoti lau).
+- **Growth option:** E (Creature Partnership) + C (Worldwalker). Ladder: distrust → rescue → shared ability → betrayal test → mutual sacrifice → chosen bond.
+
+## 6. Soul Creatures
+| Naam | Species | Story job | Personality | Power | Weakness | Apna goal | Hero ko kyun chunta hai | Bina iske |
+|---|---|---|---|---|---|---|---|---|
+| अंश | Ash Cat (logon ki nazar mein) / **Prism Lion** (asli) | First Bond + Legendary | Ziddi, chupchaap, taane maarne wala, andar se wafadaar; Raghu ki maut ka gussa | Doosre tattva "pee" kar apne andar rakh sakta hai; dheere dheere paanchon tattva | Abhi bahut chhota; ek tattva zyada piye toh beemar; khud se lambi ladai nahi kar sakta | Raghu ka badla, aur us "khaali ghar" ko dhoondhna jisme wo poora ho sake | Aryan ne apni jaan par khelkar use aag se bachaya; Aryan ki aatma mein uske liye jagah hai | Kahani ka dil aur power system dono khatam |
+| Ember Bull | Fire | Personal rival ka creature | Ghamandi, gussail | Aag ki dhaar, takkar | Paani, thakaan | Apne maalik ko jitana | — | Ep 1 ka apmaan |
+| Steel Falcon | Steel/Air | Meera ka creature | Satark, imaandaar | Tracking, tez nazar | Bijli aur chumbak | Sach dhoondhna | Ansh ki asliyat sabse pehle pehchaanta hai | Meera ka shak |
+| Iron Hound | Iron | Gajendra ka creature | Kathor, wafadaar | Peecha karna, lohe jaisi khaal | Dheema mudna | Hukm maanna | — | Registry ka khatra |
+| अचल | Horn Stag | Haritvan ka sarkari wakeel (rival → guru) | Purana, gambheer, insaanon par shak | Sach ki gandh, seengon se roshni | Jhooth ke saamne gussa | Creatures ki azaadi bachana | Baad mein Aryan ki imaandaari dekhkar | Act 3 ka conflict |
+
+## 7. Main Characters
+| Naam | Role | Personality | Want | Problem / secret | Arc | Bolne ka andaaz |
+|---|---|---|---|---|---|---|
+| आर्यन | Hero | Shaant, tez, dabaa hua dard | Badla nahi, sach | Khud ko kamzor maanta hai | Dud → Prism Lion ka saathi → naya pehchaan | Dheema, soch kar bolna; gusse mein kam shabd |
+| रघु बाबा | Guru (Ep 1 mein maut) | Kissa-go, dayalu, rahasyamay | Ansh ko chhupaye rakhna | Khud bhi Dud the; Ansh unke saath paida nahi hua tha, unhone use pachaas saal pehle khandhar mein paaya aur jhootha record banwaya (reveal ~Ep 20) | Yaadon aur purani kahaniyon mein lautte hain | Kahaniyon wali, thehri hui |
+| मीरा | Registry trainee (rival → ally → love interest), 20 | Niyam maanne wali, imaandaar, ziddi | Registry mein upar uthna aur sach | Uske pita bhi Registry mein the aur ek "galat" seal ke baad gayab hue (Act 2 reveal) | Kanoon vs sach; Aryan ki dushman se saathi | Seedhi, tez, sarkari lehja jo dheere naram hota hai |
+| विक्रांत | Personal rival, 20 | Ameer, ghamandi | Bond Day jeetna, sabse upar rehna | Ghar mein pita ki ummeedon ka dabaav | Ep 1–35 dushman; baad mein ek bade pal mein badalta hai | Oonchi awaaz, taane |
+| अधिकारी गजेंद्र | Registry adhikari | Kathor, kanoon ka andha bhakt | Shehar mein "vyavastha" | Neend ke pattharon ka asli istemaal jaanta hai (aage reveal) | Ep 30–45 tak control tootta hai | Bhaari, bina bhaav |
+| शांता काकी | Raghu ki padosan | Darpok, bhali | — | Usne sach mein "Aryan" ko dekha tha | Ep 1 gawah | Ghabrayi hui |
+| दूसरा आर्यन (सेनापति) | Aaina Lok ka senapati, Raghu ka qatil | Thanda, anushasit, dukhi | Aaina Lok ko bachana | Uski duniya ka sooraj bujh raha hai; use Ansh chahiye | Realm villain; ant mein aakhri faisla | Bilkul Aryan ki awaaz, lekin thandi aur dheemi |
+| रानी निद्रा | Swapndesh ki rani | Dukhi, gussail, buddhimaan | Soye creatures ko jagakar insaanon se badla | Insaanon ne sach mein un par zulm kiya | Ancient/realm force, Ep 56–100 | Gehri, gunjti |
+
+## 8. Villains
+| Layer | Kaun | Reason / fear | Methods | Episodes | Hero ka alternate solution |
+|---|---|---|---|---|---|
+| Personal | विक्रांत | Apni jagah khone ka dar | Apmaan, jaal | 1–35 | Imaandaari se jeetna, use bachana |
+| Institutional | अधिकारी गजेंद्र + Bond Registry | "Bina creature ke log aur awaara creatures shehar ke liye khatra" | Kanoon, hirasat, neend ke patthar | 1–45 | Creature ki marzi ka kanoon |
+| Realm | दूसरा आर्यन | Apni duniya ko marte dekhna | Qatl, Ansh ko cheenna | 1 (chhaya), 41–100 | Aaina Lok ke sooraj ko bina chori bachane ka raasta |
+| Ancient | रानी निद्रा | Insaanon ka zulm | Soye creatures ki sena, gates kholna | 56–100 | Neend ke pattharon ka ant aur nayi sandhi |
+
+## 9. Emotional Anchor
+- **Primary:** Creature Bond (Aryan aur Ansh): possession vs freedom.
+- **Secondary:** Rival-to-Ally romance (Aryan aur Meera): status vs trust. Ep 1–20 takraav, 25–40 izzat aur chhote pal, 60+ ehsaas.
+- **Tertiary:** Raghu Baba ki yaadein (lost parent jaisa).
+
+## 10. Big Milestones
+- **Emotional rise:** rejected soul (Ep 1) → first magical contact (Ep 1) → bond test (Ep 7–10, 31–35) → personal danger (Ep 1–25) → forbidden world (Ep 26) → public miracle (Ep 81–85) → new identity (Ep 100)
+- **Pehla forbidden world:** हरितवन, creature adaalat.
+- **Public miracle (Ep ~81–85):** Deepnagar ke saare neend ke patthar ek saath jaagne lagte hain; Aryan aur Ansh paanchon tattva se unhe shaanti se rokte hain, poore shehar ke saamne. Ansh pehli baar Prism Lion roop mein.
+- **Ep 100:** Aryan ki nayi pehchaan: "राख का शेर", Deepnagar ka pehla Dud jise poora shehar maanta hai. Next mystery: pehla Prism Lion kisne banaya, aur Ansh ke jaise chaar aur kahan so rahe hain?
+
+## 11. Glossary
+| Term / Naam | Exact spelling | Matlab |
+|---|---|---|
+| Hero | आर्यन | — |
+| Creature | अंश | Aryan ka saathi |
+| Guru | रघु बाबा | Kissa-go |
+| Rival | विक्रांत | — |
+| Registry trainee | मीरा | — |
+| Adhikari | अधिकारी गजेंद्र | — |
+| Padosan | शांता काकी | — |
+| City | दीपनगर | — |
+| Core terms (English script) | Soul Creature, Bond, Bond Registry, Dud, Bond Day | — |
+| Species (English script) | Ash Cat, Prism Lion, Ember Bull, Steel Falcon, Iron Hound, Horn Stag | — |
+| Dud ki nishani | राख की पट्टी | Bayi kalaai |
+| Seal | नींद का पत्थर / नींद के पत्थर | — |
+| Tattva | अग्नि, जल, वायु, पृथ्वी, आकाश (narration mein आग, पानी, हवा, मिट्टी bhi chalega) | — |
+| Realms | हरितवन, आईना लोक, स्वप्नदेश | — |
+| Portal | गवाह द्वार | — |
+| Mirror double | दूसरा आर्यन / सेनापति | — |
+| Dream queen | रानी निद्रा | — |
+| Haritvan wakeel | अचल | — |
+
+## 12. Zone 9 Self-Check
+- [x] Society mein Soul Creature ki bhoomika clear
+- [x] Hero Dud kyun maana jaata hai, clear
+- [x] Emotional wound aur immediate goal clear
+- [x] Pehla important creature aur story job clear
+- [x] Starting institution (Bond Registry) ka conflict clear
+- [x] Secret edge aur first unlock clear
+- [x] Power ka measurable cost clear
+- [x] Pehla personal villain clear
+- [x] Pehla forbidden world aur rules clear
+- [x] Creatures aur gateways ka sambandh clear (gawah creature ki ijaazat)
+- [x] Public miracle clear
+- [x] Ep 100 identity aur next threat clear

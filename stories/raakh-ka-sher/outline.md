@@ -1,0 +1,66 @@
+# Series Outline — राख का शेर
+
+## A. Length Plan
+- **Words per episode:** 2200–2800 (target 2400–2600)
+- **Contest minimum:** 1,00,000 words, yaani lagbhag 40 episodes. Official rules se confirm karna hai.
+- **Creative horizon:** 100 episodes
+- **Submission milestone:** Episode 40 tak Act 3 complete (adaalat ki jeet + qatil ka aaine wala raaz), jo apne aap mein ek satisfying arc hai.
+
+## B. Act Plan
+| Act | Episodes | Naam | Location | Hero ka goal | Main conflict | Act payoff | Act-end hook |
+|---|---|---|---|---|---|---|---|
+| 1 | 1–10 | राख की पट्टी | दीपनगर | Qatl ke ilzaam se bachna, Ansh ko 7 raaton tak bachana | Registry + qatil ka chehra | Pehli lau (agni), 7vi raat Ansh bach jaata hai | Raghu Baba ki chhupi diary: "Ansh mere saath paida nahi hua tha" |
+| 2 | 11–25 | पुराना हिसाब | दीपनगर | Raghu ka sach aur qatil ka raasta | Gajendra, Vikrant, Meera ka peecha | Raghu Baba ka raaz, Meera ka bharosa, pehli earned jeet | Registry ka faisla: bond kaata jaayega. Gawah dwar khulta hai |
+| 3 | 26–40 | जंगल की अदालत | हरितवन | Saabit karna ki Ansh ne khud chuna | Achal ka mukadma, creatures ka shak | Adaalat ki jeet, jal tattva, Achal ka samman | Gawah creature ki yaad: qatil aaine se aaya tha |
+| 4 | 41–55 | आईने का सौदा | आईना लोक | Doosre Aryan ka saamna | Senapati, pehchaan ghulna | Vayu tattva, doosre Aryan ka dard samajhna | Senapati Rani Nidra se milta hai |
+| 5 | 56–70 | सोए हुए जाग रहे हैं | स्वप्नदेश | Soye creatures ka sach | Rani Nidra ka badla vs insaanon ka zulm | Prithvi tattva, Registry ka sach public | Saare neend ke patthar ek raat jagenge |
+| 6 | 71–85 | पाँचवाँ तत्व | दीपनगर + स्वप्नदेश | Aakash tattva aur Ansh ka asli roop | Shakti ki keemat, shehar ka dar | Public miracle, Prism Lion roop | Senapati ko Ansh chahiye, aakhri raat ki tareekh |
+| 7 | 86–100 | राख से उठता शेर | सब duniyaan | Bina zabardasti sabko bachana | Aakhri faisla | Neend ke pattharon ka ant, nayi sandhi | Pehla Prism Lion kisne banaya? |
+
+## C. Retention & Payoff Map
+| Episodes | Major payoff | Next curiosity |
+|---|---|---|
+| 1–10 | Impossible bond, pehli lau, Ansh 7 raaton se bachta hai | Qatil Aryan jaisa kyun hai? |
+| 11–25 | Raghu ka raaz, Meera ka saath, pehli jeet | Ansh asal mein kya hai? |
+| 26–40 | Adaalat ki jeet, jal tattva | Aaine ke paar kaun hai? |
+| 41–55 | Doosre Aryan ka sach | Soye creatures kya chahte hain? |
+| 56–70 | Registry ka sach public | Kya saare patthar jaag jaayenge? |
+| 71–85 | Prism Lion roop, public miracle | Senapati ka aakhri vaar? |
+| 86–100 | Nayi sandhi | Pehla Prism Lion kisne banaya? |
+
+Rhythm checks: [x] har episode naya danger/clue/choice [x] har 3–5 mini-payoff [x] har 8–10 reversal [x] har 10 cost reminder [x] har 10–15 direction change [x] har 20–25 world-changing event [x] Ep 100 payoff + mystery
+
+## D. Episode-by-Episode Plan (1–10)
+
+### Episode 1: कातिल मेरे जैसा था
+- **Status:** written
+- **Hook:** Jis raat Raghu Baba ki jaan gayi, teen logon ne Aryan ko unke ghar se nikalte dekha, jabki Aryan us waqt bazaar mein sabke saamne zameen par pada tha.
+- **Scenes:** (1) Duniya, Dud, Raghu Baba aur Ansh ka parichay; Raghu Ansh ko Aryan ko saunp kar jaate hain. (2) Bond Day mela: Vikrant ka apmaan, Ember Bull ki aag, Aryan Ansh ko bachata hai, aag gayab, Ansh ki sunehri aankhen; Meera dekh leti hai. (3) Raat, Raghu Baba marte hue: "7 raatein", "apne hi chehre par bharosa mat karna". (4) Ansh kaat-ta hai, phir pehli yaad: qatil ka chehra Aryan ka. (5) Registry, Shanta Kaki ki gawahi, Gajendra ka faisla, Ansh khud Aryan ko chunta hai, raakh ki patti pighalti hai, deewar par sher ki parchhaai, Ansh ki awaaz.
+- **Cliffhanger:** Darwaze par kaale labaade mein doosra Aryan khada hai.
+
+### Episode 2: दो आर्यन
+- Doosra Aryan ek pal mein gayab; sipahi use asli Aryan ki chaal samajhte hain. Afra-tafri mein Aryan Ansh ke saath bhaagta hai. Meera peecha karti hai lekin use pakadne ke bajay ek sawal poochti hai. Ansh Aryan ki baat maanne se inkaar karta hai (creature agency). **Cliffhanger:** Gajendra poore shehar mein ailaan karta hai: Raghu ka qatil Dud Aryan hai, aur use pakadne wale ko inaam.
+
+### Episode 3: पहली रात
+- Purane kuein ke paas chhupna. Ansh ki pehli baatcheet: gussa, Raghu ka dukh. Aryan ka bukhaar (bond ka pehla asar). Raghu Baba ki ek kahani yaad aati hai jisme ek chhupa nishaan tha. **Cliffhanger:** Ansh ki doosri yaad: Raghu Baba ne pachaas saal pehle use ek khandhar se uthaya tha.
+
+### Episode 4: कहानी में छिपा नक्शा
+- Raghu ki kahaniyon mein chhupa sanket Aryan ko unke purane sandook tak le jaata hai. Vikrant aur uske dost Aryan ko pakadne aate hain. **Mini-payoff:** Ansh pehli baar jaanbujhkar Ember Bull ki chingari "peeta" hai. **Cliffhanger:** Sandook khaali hai, koi pehle hi aa chuka hai, aur deewar par Aryan ki likhaai mein ek sandesh.
+
+### Episode 5: मीरा का सौदा
+- Meera Aryan ko pakad leti hai, lekin uski kahani sunti hai; Steel Falcon Ansh se nahi darta, jhukta hai. Meera teen din ka samay deti hai: saboot laao. **Cliffhanger:** Shanta Kaki gayab ho jaati hai.
+
+### Episode 6: गवाह जो गायब हो गई
+- Shanta Kaki ki talaash; doosre Aryan ke nishaan; shehar ke log Aryan par hamla karte hain. **Cliffhanger:** Shanta Kaki milti hai, behosh, aur uske haath mein ek tukda aaine ka.
+
+### Episode 7: बिना शब्दों का भरोसा
+- Ansh ki tabiyat bigadti hai (Ember Bull ki aag zyada pee li thi). Aryan bina kisi faayde ke uska ilaaj karta hai, apne bukhaar ke bawajood. Bond ka pehla sachcha pal. **Cliffhanger:** Gajendra ka Iron Hound unki gandh pakad leta hai.
+
+### Episode 8: पहली लौ
+- Registry ka ghera. Ansh apni marzi se Aryan ko pehli shakti deta hai: haath par chhoti si lau. Aryan bachkar nikalta hai lekin badan barf jaisa thanda pad jaata hai (pehla cost). **Payoff:** First power. **Cliffhanger:** Meera ne sab dekh liya.
+
+### Episode 9: छठी रात
+- Sirf ek raat baaki. Kanoon ke hisaab se Ansh ka bond Registry mein darj na hua toh bhi use sula diya jaayega. Aryan ek khatarnak faisla leta hai: khud Registry jaayega. **Cliffhanger:** Registry ke andar Gajendra Ansh ko neend ke patthar ke saamne rakhta hai.
+
+### Episode 10: सातवीं रात
+- Registry mein mukabla; Meera ka pehla chhota sa saath; Ansh patthar ki neend ka jaadu "pee" jaata hai aur bach jaata hai, lekin bahut kamzor ho jaata hai. **ACT 1 PAYOFF:** Ansh bach gaya, bond sabke saamne saabit. **ACT-END HOOK:** Raghu Baba ki chhupi diary: "अंश मेरे साथ पैदा नहीं हुआ था। और आर्यन, तुम Dud नहीं हो।"
