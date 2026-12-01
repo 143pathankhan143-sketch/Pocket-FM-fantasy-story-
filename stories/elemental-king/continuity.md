@@ -68,3 +68,4 @@
 - **Kya badla:** आर्यन अब Dud नहीं (पर Registry के लिए नामुमकिन)। बाबा मृत। आर्यन पर कत्ल का इल्जाम। Countdown शुरू: रात 1 of 7।
 - **Cliffhanger:** गली में चीख; दरवाजे पर काले लबादे में दूसरा आर्यन, सबके सामने।
 - **Word count:** 2507
+- **Voice version:** `episodes/ep-001-voice.txt` (12 mood labels, 83 tags; plan `voice/ep-001.json`)

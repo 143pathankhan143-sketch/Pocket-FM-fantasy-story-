@@ -75,7 +75,12 @@ If you cannot output 2200–2800 words in one reply, write the episode in two pa
 
 ## Step 5 — Save and update
 
-1. Save the episode file.
+1. Save the episode file (clean version, `ep-NNN.txt`).
+1b. Make the voice version (see `agent.md` §3 "Two versions"):
+   - Write `stories/<series-slug>/voice/ep-NNN.json` with mood `labels` (about one per scene or mood shift, 8 to 14 per episode) and `tags` (most paragraphs; key = paragraph number counting non-empty lines, title = 1).
+   - Run `python3 tools/make_voice_version.py stories/<series-slug>/episodes/ep-NNN.txt stories/<series-slug>/voice/ep-NNN.json`.
+   - Run `python3 tools/check_episode.py stories/<series-slug>/episodes/ep-NNN-voice.txt`. It must PASS and say the text matches the clean file.
+   - If you later edit the clean episode, regenerate the voice file (re-check paragraph numbers in the JSON).
 2. Update `continuity.md`: Current Status, trackers, new terms, open mysteries, and a 4–6 line summary of this episode with its word count.
 3. Update `outline.md`: mark this episode as "written". Add any new idea that came up for later episodes.
 4. If a new name or term appeared, add it to the bible Glossary.

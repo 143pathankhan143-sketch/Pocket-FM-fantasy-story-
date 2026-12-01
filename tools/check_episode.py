@@ -16,16 +16,25 @@ Checks one or more episode files (.txt) against the rules in agent.md:
   - markdown leftovers (#, **, bullet lines)
   - brackets / parentheses (stage directions are not allowed)
 
+Voice mode (--voice, or automatic for files ending in -voice.txt):
+  The voice version (ep-NNN-voice.txt) may contain mood label lines such as
+  WARM/INTIMATE and inline English tags such as [say with gentle warmth].
+  These are stripped first, then every normal rule is checked on the story
+  text. The stripped text is also compared with the clean ep-NNN.txt, so the
+  two versions never drift apart.
+
 Usage:
     python3 tools/check_episode.py stories/my-series/episodes/ep-001.txt
     python3 tools/check_episode.py stories/my-series/episodes/*.txt
     python3 tools/check_episode.py ep.txt --min 2200 --max 2800
+    python3 tools/check_episode.py stories/my-series/episodes/ep-001-voice.txt
 
 Exit code is 0 when there are no ERRORs (warnings are allowed), 1 otherwise.
 Only the Python standard library is used.
 """
 
 import argparse
+import os
 import re
 import sys
 import unicodedata
@@ -53,6 +62,8 @@ LATIN_STOP_AFTER_HINDI_RE = re.compile(rf"[{DEVANAGARI}]\.(?!\.)")
 SCRIPT_DIALOGUE_RE = re.compile(rf"^\s*[{DEVANAGARI}A-Za-z]+(\s[{DEVANAGARI}A-Za-z]+)?\s*[-–—]\s*[\"“]")
 COLON_DIALOGUE_RE = re.compile(r":\s*[\"“]")
 MARKDOWN_RE = re.compile(r"^\s*(#{1,6}\s|[-*•]\s|\d+\.\s)|\*\*")
+VOICE_LABEL_RE = re.compile(r"^[A-Z][A-Z ]*(/[A-Z][A-Z ]*)*$")
+VOICE_TAG_RE = re.compile(r"\[[^\[\]\n]+\] ?")
 WORD_RE = re.compile(rf"[{DEVANAGARI}A-Za-z0-9]")
 REPEATED_WORD_RE = re.compile(rf"(?<![{DEVANAGARI}\w])([{DEVANAGARI}\w]+)[,\s]+\1(?![{DEVANAGARI}\w])")
 
@@ -75,14 +86,55 @@ def count_words(lines):
     return total
 
 
-def check_file(path, min_words, max_words):
+def strip_voice(lines):
+    """Remove mood label lines and [tags]; keep line numbers stable."""
+    out, n_labels, n_tags, problems = [], 0, 0, []
+    for i, line in enumerate(lines, start=1):
+        if VOICE_LABEL_RE.match(line.strip()) and line.strip():
+            out.append("")
+            n_labels += 1
+            continue
+        n_tags += len(VOICE_TAG_RE.findall(line))
+        line = VOICE_TAG_RE.sub("", line)
+        if "[" in line or "]" in line:
+            problems.append(f"Line {i}: tag ka bracket adhoora hai.")
+        out.append(line)
+    return out, n_labels, n_tags, problems
+
+
+def normalized_body(lines):
+    paras = [l.strip() for l in lines if l.strip()]
+    return paras
+
+
+def check_file(path, min_words, max_words, voice=False):
     errors, warnings, info = [], [], []
 
     with open(path, encoding="utf-8") as fh:
         raw = fh.read()
 
     raw = raw.replace("\r\n", "\n")
-    lines = raw.split("\n")
+    raw_lines = raw.split("\n")
+    lines = raw_lines
+    if voice:
+        lines, n_labels, n_tags, problems = strip_voice(raw_lines)
+        errors.extend(problems)
+        info.append(f"Voice mode: {n_labels} mood labels, {n_tags} tags hata kar check kiya.")
+        if n_tags == 0:
+            warnings.append("Voice file mein ek bhi [tag] nahi mila.")
+        clean_path = re.sub(r"-voice(\.txt)$", r"\1", path)
+        if clean_path != path and os.path.exists(clean_path):
+            with open(clean_path, encoding="utf-8") as fh:
+                clean_lines = fh.read().replace("\r\n", "\n").split("\n")
+            a, b = normalized_body(lines), normalized_body(clean_lines)
+            if a == b:
+                info.append(f"Story text {os.path.basename(clean_path)} se bilkul match karta hai.")
+            else:
+                diff_at = next((k for k, (x, y) in enumerate(zip(a, b), 1) if x != y), min(len(a), len(b)) + 1)
+                errors.append(
+                    f"Tags hatane ke baad text {os.path.basename(clean_path)} se match nahi karta "
+                    f"(paragraph {diff_at} par farq). Dono versions ka story text same hona chahiye."
+                )
 
     # Title handling
     first_content_idx = next((i for i, l in enumerate(lines) if l.strip()), None)
@@ -109,7 +161,7 @@ def check_file(path, min_words, max_words):
 
     # Blank line rules
     blank_run = 0
-    for i, line in enumerate(lines, start=1):
+    for i, line in enumerate(raw_lines, start=1):
         if line.strip() == "":
             blank_run += 1
             if blank_run == 2:
@@ -191,12 +243,15 @@ def main():
     parser.add_argument("files", nargs="+", help="Episode .txt files")
     parser.add_argument("--min", type=int, default=MIN_WORDS, help="Minimum words (default 2200)")
     parser.add_argument("--max", type=int, default=MAX_WORDS, help="Maximum words (default 2800)")
+    parser.add_argument("--voice", action="store_true",
+                        help="Voice version: mood labels aur [tags] allowed (files ending in -voice.txt par apne aap)")
     args = parser.parse_args()
 
     any_error = False
     for path in args.files:
         try:
-            errors, warnings, info, _ = check_file(path, args.min, args.max)
+            voice = args.voice or path.endswith("-voice.txt")
+            errors, warnings, info, _ = check_file(path, args.min, args.max, voice=voice)
         except FileNotFoundError:
             print(f"\n=== {path} ===\nERROR: file nahi mili.")
             any_error = True

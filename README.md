@@ -31,6 +31,7 @@ examples/
 
 tools/
   check_episode.py                    Episode ka word count aur formatting check
+  make_voice_version.py               Clean episode se emotion tags wala voice version banata hai
 
 stories/                              Aapki series yahan save hongi
 source-pdfs/                          Original teen PDFs (sirf record ke liye)
@@ -98,6 +99,21 @@ Yeh check karta hai:
 - Hindi mein `.` ki jagah `।`
 
 Result **PASS** ya **FAIL** aata hai.
+
+### Har episode ke do version
+| File | Kis kaam ki | Emotion kaise |
+|---|---|---|
+| `ep-001.txt` | **Contest submission** | Sirf shabdon mein (`काँपती आवाज में कहा`). Brackets ya labels nahi. |
+| `ep-001-voice.txt` | AI voice / recording | Upar wala text + `TENSE/SUSPENSEFUL` jaise mood labels aur `[say with gentle warmth]` jaise tags |
+
+Voice version banane ke liye:
+
+```bash
+python3 tools/make_voice_version.py stories/<series-name>/episodes/ep-001.txt stories/<series-name>/voice/ep-001.json
+python3 tools/check_episode.py stories/<series-name>/episodes/ep-001-voice.txt
+```
+
+Checker voice file ke tags hata kar baaki saare rules check karta hai, aur yeh bhi dekhta hai ki dono files ka story text bilkul same ho. **Contest mein sirf clean `ep-001.txt` bhejna.**
 
 ---
 
