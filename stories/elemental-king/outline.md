@@ -1,4 +1,4 @@
-# Series Outline — राख का शेर
+# Series Outline — Elemental King
 
 ## A. Length Plan
 - **Words per episode:** 2200–2800 (target 2400–2600)

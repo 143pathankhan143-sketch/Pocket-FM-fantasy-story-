@@ -1,12 +1,13 @@
-# Series Bible — राख का शेर
+# Series Bible — Elemental King
 
 > Single source of truth. Har episode likhne se pehle padho. Story text Devanagari mein; planning notes Hinglish mein.
 
 ---
 
 ## 0. Series Snapshot
-- **Series title (Hindi):** राख का शेर
-- **Series slug:** `raakh-ka-sher`
+- **Series title (Pocket FM):** Elemental King (user ne chuna; isi naam se app par dikhega)
+- **Hindi tagline / subtitle:** राख का शेर (story ke andar Aryan ki pehchaan, Ep 100 payoff)
+- **Series slug:** `elemental-king`
 - **Logline:** दीपनगर का सबसे कमजोर लड़का और शहर का सबसे कमजोर Creature। लेकिन जिस रात आर्यन के गुरु का कत्ल होता है, कातिल का चेहरा बिल्कुल आर्यन जैसा होता है, और राख जैसा दिखने वाला नन्हा अंश असल में पाँचों तत्वों का शेर निकलता है।
 - **Story type:** Underdog Fantasy + Murder Mystery + Courtroom Drama + Mirror Realm Thriller
 - **Core emotion:** "Jise sab kamzor samajhte hain, wahi andar se sabse mazboot hai."

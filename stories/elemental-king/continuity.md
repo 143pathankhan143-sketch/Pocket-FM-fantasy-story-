@@ -1,4 +1,4 @@
-# Continuity Log — राख का शेर
+# Continuity Log — Elemental King
 
 > Har episode likhne ke **baad** update karo, aur agla episode likhne se **pehle** padho.
 
