@@ -12,7 +12,7 @@ Read, in this order:
 1. `stories/<series-slug>/bible.md` — especially Hero, Magic System Rules, Creatures, Glossary
 2. `stories/<series-slug>/continuity.md` — Current Status, trackers, open mysteries, and the last 3 episode summaries
 3. `stories/<series-slug>/outline.md` — this episode's plan
-4. The last 300–400 words of the previous episode file, so the new episode continues smoothly
+4. The last 300–400 words of the previous episode file. **The new episode must start from its last 2–3 lines** (same moment, same place, re-told in fresh words), see `agent.md` §4 "Seamless continuation"
 
 If this episode has no plan in the outline yet, write its plan block in `outline.md` first (and plan the next 10 if needed).
 
@@ -22,6 +22,7 @@ Open a reference file only when you need something specific (for example a power
 
 Fill this in your head or as a short note. Do not show it unless the user asks:
 
+- **Opening:** pick up the previous episode's last 2–3 lines and continue from that exact moment (no time jump, no recap)
 - **Hook (first 100–150 words, about 30–60 seconds of audio):** insult, threat, strange creature behaviour, forbidden clue or an emotional question
 - **Goal:** what the hero wants in this episode
 - **3–5 scenes**, each around 450–650 words, each with a clear purpose

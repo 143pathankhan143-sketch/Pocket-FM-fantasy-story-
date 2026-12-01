@@ -105,5 +105,7 @@ Result **PASS** ya **FAIL** aata hai.
 - **Word count:** 2200–2800 words per episode. Reference 03 mein 2200–2500 likha hai, lekin is project mein 2200–2800 final hai.
 - **Language:** Agent aapse Hinglish mein baat karega; story sirf Hindi (Devanagari) mein hogi.
 - **Nukta:** Story mein nukta nahi hoga (`आवाज`, `जरूर`, `फिर`).
+- **Episode jodna:** Episode 2 se har episode pichhle episode ki aakhri 2–3 lines wale pal se hi shuru hoga, bina time jump ke.
+- **Ek hi version:** Sirf clean `ep-NNN.txt` banega. `WARM/INTIMATE` ya `[say with ...]` jaise tags wala alag voice version nahi banega.
 - **Beat sheet:** Reference 02 ki 100-episode kahani sirf structure ka example hai. Agent us plot ko copy nahi karega.
 - **Contest rules:** Official contest rules aur deadline hamesha final hain. Submit karne se pehle unhe ek baar confirm kar lena.

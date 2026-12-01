@@ -188,6 +188,8 @@ When writing a complete story/chapter:
 - No production notes, labels, scene numbers, markdown or recap headings
 - First 30–60 seconds (about the first 100–150 words): a hook (insult, threat, strange creature behaviour, forbidden clue or emotional question)
 - Last lines: a meaningful cliffhanger (reveal, danger, cost, relationship or misunderstanding)
+- **Seamless continuation (user decision):** from Episode 2 onward, every episode must begin from the last 2–3 lines of the previous episode. Re-tell that final moment in fresh words (do not copy the sentences) in the opening lines, then continue the scene from that exact moment, same place and same time. Do not jump ahead in time and do not open with a recap. The cliffhanger of the previous episode is the hook of the new one.
+- **One version only (user decision):** write only the clean episode file `ep-NNN.txt`. Do not make a second "voice" version with mood labels such as `WARM/INTIMATE` or tags such as `[say with gentle warmth]`. Emotion is written only in the words of the story.
 - Language: simple, natural Hindi in Devanagari for both narration and dialogue
 
 ---
