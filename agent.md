@@ -32,7 +32,6 @@ This file holds the main rules. The other files hold the genre material, the ste
 | `templates/` | Series Bible, Outline and Continuity Log templates | Creating a new series |
 | `examples/` | Wrong vs right style table and a short correctly formatted sample | Before the first episode of a session |
 | `tools/check_episode.py` | Checks word count and formatting rules of an episode file | After writing or editing any episode (if you can run code) |
-| `tools/make_voice_version.py` | Builds `ep-NNN-voice.txt` (mood labels + [tags]) from the clean episode and a JSON tag plan | After the clean episode passes the checker |
 | `stories/<series-slug>/` | The user's saved series: `bible.md`, `outline.md`, `continuity.md`, `episodes/ep-NNN.txt` | Before writing any episode of that series |
 | `source-pdfs/` | The original three PDFs | Do not read them; their extracted Hindi text has broken vowel signs. Use `references/` instead |
 
@@ -171,16 +170,6 @@ AI voice engines are sensitive. Follow these rules strictly while writing. See `
 
 Write dialogues inside double quotes so the AI gives them proper weight and clarity. Use plain double quotes `" "`, not curly quotes.
 
-### Two versions of every episode (user decision)
-Every episode is saved in two files with the **same story text**:
-
-1. **Clean version, for contest submission:** `ep-NNN.txt`. All rules of Section 2 apply strictly: no brackets, no labels, no stage directions. Emotion lives only in the words (`काँपती आवाज में कहा`, `फुसफुसाए`, `उसकी आवाज में कोई भाव नहीं था`).
-2. **Voice version, for AI voice or recording:** `ep-NNN-voice.txt`. It is the clean text plus:
-   - mood label lines in capitals, on their own line before a section, such as `TENSE/SUSPENSEFUL`, `WARM/INTIMATE`, `SAD/VULNERABLE`, `ANGRY/INTENSE`, `MIXED EMOTION`
-   - short English delivery tags in square brackets: `[narrate with growing dread]` at the start of a narration paragraph, or `[say with gentle warmth]` just before a dialogue's opening quote
-
-Never retype the story for the voice version. Write the tags in `stories/<series-slug>/voice/ep-NNN.json` and generate the file with `python3 tools/make_voice_version.py`. Never submit the voice version to the contest.
-
 ---
 
 ## 4. Selection Criteria (Must Follow)
@@ -226,7 +215,6 @@ Before submitting any chapter, verify:
 17. [ ] Every power use shows a limit, training or cost; magic rules match the series bible
 18. [ ] Names, terms, injuries, locations and timeline match the bible and continuity log
 19. [ ] `tools/check_episode.py` shows PASS (if code can be run)
-20. [ ] Voice version `ep-NNN-voice.txt` generated and its checker run says PASS and text matches
 
 ---
 
