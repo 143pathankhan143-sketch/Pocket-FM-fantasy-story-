@@ -39,13 +39,16 @@ Rhythm checks: [x] har episode naya danger/clue/choice [x] har 3–5 mini-payoff
 - **Cliffhanger:** Darwaze par kaale labaade mein doosra Aryan khada hai.
 
 ### Episode 2: दो आर्यन
-- Doosra Aryan ek pal mein gayab; sipahi use asli Aryan ki chaal samajhte hain. Afra-tafri mein Aryan Ansh ke saath bhaagta hai. Meera peecha karti hai lekin use pakadne ke bajay ek sawal poochti hai. Ansh Aryan ki baat maanne se inkaar karta hai (creature agency). **Cliffhanger:** Gajendra poore shehar mein ailaan karta hai: Raghu ka qatil Dud Aryan hai, aur use pakadne wale ko inaam.
+- **Status:** written
+- **Opening (continuation):** Ep 1 ki aakhri lines se seedha: darwaze par laalten ki roshni mein doosra Aryan.
+- **Scenes:** (1) Doosra Aryan sirf Ansh se bolta hai "चलो, अंश। घर चलो।"; Ansh phunkaarta hai; Aryan Ansh ka darr seene mein mehsoos karta hai (Soul Sensing, sar dard). Neeli lau, saari laltenen bujhti hain. (2) Andhere mein afra-tafri, Gajendra ise Dud ki chaal samajhta hai. Baba ki kahani ki line yaad: "जिस घर में कहानियाँ रहती हैं, उसका एक दरवाजा हमेशा पीछे होता है।" Ansh Baba ko chhodne se inkaar karta hai (creature agency); Aryan hukm nahi, vaada karta hai, Baba ki bujhi laalten uthata hai; Ansh khud kandhe par aata hai. Rasoi ki khidki, jale haathon ka dard. (3) Gali mein cheekhne wala sipahi: saans atki, honth neele, uske Lantern Moth ki roshni bujhi. Aryan Vaidya Haridas ki seekh se uski jaan bachata hai (Vaidya beej), isi mein Steel Falcon use dekh leta hai. Peecha, laalten jalane wali galiyon ka gyaan; chhat par doosra Aryan sirf dekhta hai. (4) Purane ghaat ka pul: Meera ka sawal, "तुम्हारे माथे का निशान किस तरफ है?" Aryan ka daayin, darwaze wale ka baayin (pehla mirror clue). Meera use jaane deti hai. (5) Subah, Haridas ki dukaan ke peeche ki deewar; sheetparni patti se jale haathon ka lep. Munaadi: qatil Dud Aryan, sau sone ke sikke inaam.
+- **Cliffhanger:** Ishtihaar ke neeche taazi syaahi mein, bilkul Aryan ki likhaai mein: "छह रातें।"
 
 ### Episode 3: पहली रात
 - Purane kuein ke paas chhupna. Ansh ki pehli baatcheet: gussa, Raghu ka dukh. Aryan ka bukhaar (bond ka pehla asar). Raghu Baba ki ek kahani yaad aati hai jisme ek chhupa nishaan tha. **Cliffhanger:** Ansh ki doosri yaad: Raghu Baba ne pachaas saal pehle use ek khandhar se uthaya tha.
 
 ### Episode 4: कहानी में छिपा नक्शा
-- Raghu ki kahaniyon mein chhupa sanket Aryan ko unke purane sandook tak le jaata hai. Vikrant aur uske dost Aryan ko pakadne aate hain. **Mini-payoff:** Ansh pehli baar jaanbujhkar Ember Bull ki chingari "peeta" hai. **Cliffhanger:** Sandook khaali hai, koi pehle hi aa chuka hai, aur deewar par Aryan ki likhaai mein ek sandesh.
+- Raghu ki kahaniyon mein chhupa sanket Aryan ko unke purane sandook tak le jaata hai. Vikrant aur uske dost Aryan ko pakadne aate hain. **Mini-payoff:** Ansh pehli baar jaanbujhkar Ember Bull ki chingari "peeta" hai. **Cliffhanger:** Sandook khaali hai, koi pehle hi aa chuka hai; bas Raghu Baba ki ek adhoori chitthi bachi hai: "अगर आर्यन यह पढ़ रहा है, तो वह आ चुका है।"
 
 ### Episode 5: मीरा का सौदा
 - Meera Aryan ko pakad leti hai, lekin uski kahani sunti hai; Steel Falcon Ansh se nahi darta, jhukta hai. Meera teen din ka samay deti hai: saboot laao. **Cliffhanger:** Shanta Kaki gayab ho jaati hai.

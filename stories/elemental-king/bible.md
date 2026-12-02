@@ -30,6 +30,12 @@ Avoided patterns: academy nahi, tournament arc nahi (Bond Day mela sirf Ep 1 ka 
 - **Bond Day:** saalana mela, naujawan apne creatures ki taakat dikhate hain.
 - Kanoon: (1) creature sirf apne janam-saathi se bond karta hai; (2) Dud kabhi bond nahi bana sakta; (3) mare hue insaan ka creature kisi aur ko nahi chun sakta. Aryan aur Ansh teeno tod dete hain.
 
+**वैद्य सभा (Healers and Alchemists, user decision):** Deepnagar mein Vaidya aur Alchemist ki bahut izzat hai, kyunki Creature ki taakat hi sab kuch hai aur Creature ko zinda aur taakatwar rakhne wala Vaidya hai (chot, Shared Pain, taakat ke ras). Ooncha Rasacharya ke saamne Adhikari Gajendra bhi sir jhukaata hai.
+- **Pad:** शिष्य → वैद्य (jadi-booti se ilaaj) → रसवैद्य (dawa mein tattva milana) → रसाचार्य (mahaan Alchemist, Registry salaah leti hai) → महारसाचार्य (shehar mein ek ya do).
+- **Kanoon:** "Dud Vaidya nahi ban sakta" (Sabha ka maanna hai ki ilaaj ke liye Creature se bimaari mehsoos karni padti hai). Isliye Aryan ka har ilaaj gair-kanooni hai.
+- **तत्व राख:** Ansh jab koi tattva peeta hai, kuch der baad uske shareer se ek chutki chamakti raakh jhadti hai. Yeh duniya ki sabse durlabh alchemy cheez hai (aag wali raakh: garam lep jo thand kam kare; paani wali: zakhm bharne wala ras). Pehli baar Ep 4 (Ember Bull ki chingari peene ke baad) dikhegi, pehli dawa Ep 11–25. Aage chor, Registry aur villain iske peeche padenge.
+- **Limits:** saamaan aur samay chahiye (ladaai ke beech turant dawa nahi); galat milaavat ulta asar karti hai; maut ka ilaaj nahi; asar thodi der ka; tattva raakh kam milti hai.
+
 **Territories (academy ke bahar):**
 | Territory | Laws | Dangers | Emotional stakes | Episodes |
 |---|---|---|---|---|
@@ -45,6 +51,18 @@ Avoided patterns: academy nahi, tournament arc nahi (Bond Day mela sirf Ep 1 ka 
 - **Realm Power:** har nayi duniya mein training aur wahan ke creatures ke bharose se ek naya tattva jaagta hai.
 - **Bond weak ho / bharosa toote:** element ulta padta hai (backfire); dono ko dard.
 - **Bina creature ke insaan:** bekaar nahi. Aryan tez dimaag, Raghu Baba ki kahaniyon ka gyaan, chupke se raasta dhoondhna aur logon ko padhna jaanta hai.
+- **Aryan ka apna hunar (Vaidya + Alchemist):** barson **वैद्य हरिदास** ki dukaan mein jadi-booti peesi (Dud ko aur kaam nahi milta tha); Raghu Baba ki kahaniyon mein nuskhe chhupe hain. Jaadu nahi, gyaan. Growth natural: practice, galtiyan, guru, majboori. Teen raaste saath badhte hain: Bond (tattva), Vaidya hunar, izzat.
+
+### Aryan ka natural growth roadmap
+| Episodes | Bond (Ansh) | Vaidya hunar | Izzat |
+|---|---|---|---|
+| 1–10 | Soul Sensing, pehli chhoti lau | Jale ka lep, lakshan pehchaanna; pehli galti, dawa ulti padti hai | "Qatil Dud", sab nafrat karte hain |
+| 11–25 | Aag ka control | Pehli tattva raakh ki dawa; gareebon ka chupke se ilaaj | Basti ke kuch log chupke se izzat karte hain |
+| 26–40 | Paani + Synchronization | Jungle ke jeevon ka ilaaj; adaalat mein zehar ka saboot | Haritvan mein "jeevon ka Vaidya" |
+| 41–70 | Hawa + mitti | Do tattva milaakar dawa; Aaina Lok ki bimaari ka ilaaj | Sabha mein naam goonjta hai |
+| 71–100 | Aakash, Prism Lion roop | Neend ke pattharon ki neend todne wala ras | Pehla Dud रसाचार्य, Elemental King |
+
+Rule: koi achanak jhatka nahi. Har nayi cheez ka sabab (training, guru, galti, majboori), har jeet ki keemat, har jeet ke baad nayi rukaavat, aur kuch ilaaj fail bhi honge.
 
 ### Ansh ke tattva (power ladder)
 | Level | Episodes | Unlock | Trigger / training | Cost / limit |
@@ -133,11 +151,18 @@ Avoided patterns: academy nahi, tournament arc nahi (Bond Day mela sirf Ep 1 ka 
 | Padosan | शांता काकी | — |
 | City | दीपनगर | — |
 | Core terms (English script) | Soul Creature, Bond, Bond Registry, Dud, Bond Day | — |
-| Species (English script) | Ash Cat, Prism Lion, Ember Bull, Steel Falcon, Iron Hound, Horn Stag | — |
+| Species (English script) | Ash Cat, Prism Lion, Ember Bull, Steel Falcon, Iron Hound, Horn Stag, Lantern Moth | — |
 | Dud ki nishani | राख की पट्टी | Bayi kalaai |
 | Seal | नींद का पत्थर / नींद के पत्थर | — |
 | Tattva | अग्नि, जल, वायु, पृथ्वी, आकाश (narration mein आग, पानी, हवा, मिट्टी bhi chalega) | — |
 | Realms | हरितवन, आईना लोक, स्वप्नदेश | — |
+| Healers | वैद्य सभा; शिष्य, वैद्य, रसवैद्य, रसाचार्य, महारसाचार्य | Vaidya aur Alchemist ki sanstha aur pad |
+| Alchemy cheez | तत्व राख | Ansh ke tattva peene ke baad jhadti raakh |
+| Aryan ke purane maalik | वैद्य हरिदास | Jinki dukaan mein Aryan jadi-booti peesta tha |
+| Doosre Aryan ki taakat | नीली लौ | Roshni aur saans chheen leti hai |
+| Creature (sipahi) | Lantern Moth | Pankhon mein sunehri roshni |
+| Jadi-booti | शीतपर्णी | Jalan kheenchne wali patti |
+| Jagah | पुराना घाट | Nadi par lakdi ka pul |
 | Portal | गवाह द्वार | — |
 | Mirror double | दूसरा आर्यन / सेनापति | — |
 | Dream queen | रानी निद्रा | — |
