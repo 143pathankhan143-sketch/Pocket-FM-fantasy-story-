@@ -36,6 +36,10 @@ Avoided patterns: academy nahi, tournament arc nahi (Bond Day mela sirf Ep 1 ka 
 - **तत्व राख:** Ansh jab koi tattva peeta hai, kuch der baad uske shareer se ek chutki chamakti raakh jhadti hai. Yeh duniya ki sabse durlabh alchemy cheez hai (aag wali raakh: garam lep jo thand kam kare; paani wali: zakhm bharne wala ras). Pehli baar Ep 4 (Ember Bull ki chingari peene ke baad) dikhegi, pehli dawa Ep 11–25. Aage chor, Registry aur villain iske peeche padenge.
 - **Limits:** saamaan aur samay chahiye (ladaai ke beech turant dawa nahi); galat milaavat ulta asar karti hai; maut ka ilaaj nahi; asar thodi der ka; tattva raakh kam milti hai.
 
+**रसवेद (user decision, Ep 3):** Vaidya Haridas ki di hui kai hazaar saal purani kitaab, "वेदों की विद्याओं पर आधारित" (hamesha poori izzat se zikr). Lakdi ki jild, dhundhle sunehri akshar, taambe ka taala jismein chaabi ka chhed hi nahi. Haridas chaalis saal mein kabhi khol nahi paaye. Ep 3: jab Ansh Aryan ke seene par leta aur dono ki dhadkan mili, taale ki daraar se halki sunehri roshni dhadkan ki taal par jali; Ansh ko usmein "राख और बारिश" ki gandh aati hai. **Rule:** kitaab ek saath nahi khulegi; Bond aur seekh ke saath panna dar panna (pehla panna lagbhag Act 1 ant / Act 2 shuru). Overpowered shortcut nahi: har panna ek seekh ya keemat ke baad.
+
+**अंश के सुनहरे मोती वाले आँसू (user decision, SECRET canon):** Ansh ne apni zindagi mein **kabhi nahi roya tha**; Ep 3 (Raghu ke gham mein) uske pehle aansu hain, jo gehre sunehri motiyon mein badle (saat moti; Aryan ke gale ki thaili mein). **Yeh "pehli baar" wali baat story mein abhi khulkar nahi batani.** Dobara aansu-moti sirf kisi bahut bade emotional pal mein (rare, user ki marzi se). Raghu Baba ki kahani: "जब किसी के आँसू मोती बन जाएँ… उसे कभी छोड़ना मत।" Moti bahut keemti hain (alchemy/rasved se juda payoff baad mein); raaz khula toh log Ansh ke peeche padenge. Ansh ko zabardasti rulaya nahi ja sakta.
+
 **Territories (academy ke bahar):**
 | Territory | Laws | Dangers | Emotional stakes | Episodes |
 |---|---|---|---|---|
@@ -160,6 +164,10 @@ Rule: koi achanak jhatka nahi. Har nayi cheez ka sabab (training, guru, galti, m
 | Alchemy cheez | तत्व राख | Ansh ke tattva peene ke baad jhadti raakh |
 | Aryan ke purane maalik | वैद्य हरिदास | Jinki dukaan mein Aryan jadi-booti peesta tha |
 | Doosre Aryan ki taakat | नीली लौ | Roshni aur saans chheen leti hai |
+| Kitaab | रसवेद | Haridas ki di hui prachin kitaab |
+| Moti | सुनहरे मोती | Ansh ke aansu (Ep 3) |
+| Nishaan | गवाह की आँख | Gola aur beech mein bindu; Baba ki lalten ke tale par |
+| Jagah | पुरानी धर्मशाला का खंडहर, सूखा कुआँ | Aryan ka chhupne ka thikana |
 | Creature (sipahi) | Lantern Moth | Pankhon mein sunehri roshni |
 | Jadi-booti | शीतपर्णी | Jalan kheenchne wali patti |
 | Jagah | पुराना घाट | Nadi par lakdi ka pul |
