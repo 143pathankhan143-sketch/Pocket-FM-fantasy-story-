@@ -51,10 +51,13 @@ Rhythm checks: [x] har episode naya danger/clue/choice [x] har 3–5 mini-payoff
 - **Cliffhanger:** "अब तुम जान गए। मैं बाबा के साथ पैदा नहीं हुआ था।"
 
 ### Episode 4: कहानी में छिपा नक्शा
-- Opening: Ep 3 ki aakhri line se. Lalten ke tale ka गवाह की आँख nishaan aur Raghu ki kahaniyon mein chhupa sanket Aryan ko unke purane sandook tak le jaata hai. Vikrant aur uske dost Aryan ko pakadne aate hain. **Mini-payoff:** Ansh pehli baar jaanbujhkar Ember Bull ki chingari "peeta" hai. **Cliffhanger:** Sandook khaali hai, koi pehle hi aa chuka hai; bas Raghu Baba ki ek adhoori chitthi bachi hai: "अगर आर्यन यह पढ़ रहा है, तो वह आ चुका है।"
+- **Status:** written
+- **Opening (continuation):** Ep 3 ki aakhri line se, kothri mein bhor.
+- **Scenes:** (1) Ansh baaki raaz batane se mana karta hai (Baba ka vaada), "जैसे तुम लालटेन का वादा निभा रहे हो"; Baba: "आर्यन खुद ढूँढ लेगा, मेरी कहानियों में"। (2) "राख वाले किस्सागो का खजाना" ki chaar panktiyan = naksha (purana ghaat; bina aankhon wala pathar ka sher fawwara; kumhaaron wali gali ke saat khambhe; "जहाँ गवाह की आँख सोती है")। (3) Din mein teen nishaan, har jagah neela paala (doosra Aryan aage); chautha = purana deepstambh; bachcha pehchaan leta hai, bheed. (4) Vikrant + do dost + Ember Bull; Aryan geeli kaai wali seedhiyon par le jaata hai (paani aur thakaan); Ansh **apni marzi se** aag peeta hai (mini-payoff); cost: Ansh tapta, chingaari wali hichkiyan; **pehli tattva raakh** sheetparni par, paudha badhta hai; Vikrant: "यह बात यहीं खत्म नहीं होगी, Dud।" (5) Sandook khaali, neela paala; Ansh ki chingaari se dhakkan par garam roshni wale akshar: **तत्व दृष्टि**; pehla prayog (laal, hara, neela; doosre Aryan ke nishaan shehar ki taraf), cost aankhon mein jalan.
+- **Cliffhanger:** Daraar mein Raghu ka adhoora kaagaz: "अगर आर्यन यह पढ़ रहा है, तो वह आ चुका है।"
 
 ### Episode 5: मीरा का सौदा
-- Meera Aryan ko pakad leti hai, lekin uski kahani sunti hai; Steel Falcon Ansh se nahi darta, jhukta hai. Meera teen din ka samay deti hai: saboot laao. **Cliffhanger:** Shanta Kaki gayab ho jaati hai.
+- Opening: Ep 4 ki aakhri line se (kaagaz haath mein, teesri raat shuru). Tattva drishti ke neele nishaanon ka peecha ek option. Meera Aryan ko pakad leti hai, lekin uski kahani sunti hai; Steel Falcon Ansh se nahi darta, jhukta hai. Meera teen din ka samay deti hai: saboot laao. **Cliffhanger:** Shanta Kaki gayab ho jaati hai.
 
 ### Episode 6: गवाह जो गायब हो गई
 - Shanta Kaki ki talaash; doosre Aryan ke nishaan; shehar ke log Aryan par hamla karte hain. **Cliffhanger:** Shanta Kaki milti hai, behosh, aur uske haath mein ek tukda aaine ka.

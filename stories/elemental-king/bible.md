@@ -40,6 +40,12 @@ Avoided patterns: academy nahi, tournament arc nahi (Bond Day mela sirf Ep 1 ka 
 
 **अंश के सुनहरे मोती वाले आँसू (user decision, SECRET canon):** Ansh ne apni zindagi mein **kabhi nahi roya tha**; Ep 3 (Raghu ke gham mein) uske pehle aansu hain, jo gehre sunehri motiyon mein badle (saat moti; Aryan ke gale ki thaili mein). **Yeh "pehli baar" wali baat story mein abhi khulkar nahi batani.** Dobara aansu-moti sirf kisi bahut bade emotional pal mein (rare, user ki marzi se). Raghu Baba ki kahani: "जब किसी के आँसू मोती बन जाएँ… उसे कभी छोड़ना मत।" Moti bahut keemti hain (alchemy/rasved se juda payoff baad mein); raaz khula toh log Ansh ke peeche padenge. Ansh ko zabardasti rulaya nahi ja sakta.
 
+**तत्व दृष्टि (user ne chuna, Ep 4):** Raghu Baba ki chhupi vidhi, deepstambh ke sandook ke dhakkan par "garam aag mein hi dikhne wale" sunehre aksharon mein likhi. Vidhi: aankhen band, apni saans saathi ki saans se milao, dhadkan ek karo, phir dekho. Asar: kuch dhadkanon tak har cheez ke andar tattva ke rang (Ansh mein laal aag, paudhon mein hari nasein, paani mein neeli lehrein; doosre Aryan ke chhue nishaan barf jaise neele, jinka peecha ho sakta hai). Teen raaste kholti hai: Vaidya (bimaari/jadi ki taakat dekhna), jaasoos (neele nishaan), Elemental (tattva pehchaanna). **Limit:** sirf Ansh paas aur shaant ho tab; kuch dhadkanein; **Cost:** aankhon mein mirch jaisi jalan, dhundhlapan, paani, sar dard. Practice se dheere badhegi. Ladder mein Soul Sensing (Level 1) ka hi agla roop; ladne ki taakat nahi (pehli lau ab bhi Ep 8).
+
+**Baba ke raaz garam roshni mein (Ep 4):** "जिस घर में रोशनी हो, वहाँ कहानियाँ भटकती नहीं" ka chhupa matlab: Raghu ke likhe raaz sirf garam aag ki roshni mein dikhte hain. Doosre Aryan ki neeli lau thandi hai, isliye use yeh nahi dikhte (uski pehli kamzori).
+
+**तत्व राख ka asar (user decision, Ep 4):** Raakh mitti ka bhojan hai. Aag wali raakh sheetparni par giri, halki chamak, jhaadi do-teen ungli badhi, nayi kompalon ki nason mein laal-sunehri chamak, thandak kai guna tez. Bahut zyada nahi, sirf ek chutki ka asar. Aryan ne paudha jad samet aur bachi raakh patte mein rakh li. (Vaidya Haridas ki line: "राख मिट्टी का भोजन है।")
+
 **Territories (academy ke bahar):**
 | Territory | Laws | Dangers | Emotional stakes | Episodes |
 |---|---|---|---|---|
@@ -164,6 +170,9 @@ Rule: koi achanak jhatka nahi. Har nayi cheez ka sabab (training, guru, galti, m
 | Alchemy cheez | तत्व राख | Ansh ke tattva peene ke baad jhadti raakh |
 | Aryan ke purane maalik | वैद्य हरिदास | Jinki dukaan mein Aryan jadi-booti peesta tha |
 | Doosre Aryan ki taakat | नीली लौ | Roshni aur saans chheen leti hai |
+| Vidhi | तत्व दृष्टि | Tattva dekhne ki takneek |
+| Jagah | पुराना दीपस्तंभ | Nadi ke mod par, Baba ke route ka aakhri khamba; sandook yahin |
+| Jagah | पुराने बाजार का फव्वारा (बिना आँखों वाला पत्थर का शेर), कुम्हारों वाली गली (सात खंभे) | Kahani ke naksha points |
 | Kitaab | रसवेद | Haridas ki di hui prachin kitaab |
 | Moti | सुनहरे मोती | Ansh ke aansu (Ep 3) |
 | Nishaan | गवाह की आँख | Gola aur beech mein bindu; Baba ki lalten ke tale par |
