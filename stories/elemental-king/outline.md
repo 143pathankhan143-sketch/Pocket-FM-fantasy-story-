@@ -57,10 +57,13 @@ Rhythm checks: [x] har episode naya danger/clue/choice [x] har 3–5 mini-payoff
 - **Cliffhanger:** Daraar mein Raghu ka adhoora kaagaz: "अगर आर्यन यह पढ़ रहा है, तो वह आ चुका है।"
 
 ### Episode 5: मीरा का सौदा
-- Opening: Ep 4 ki aakhri line se (kaagaz haath mein, teesri raat shuru). Tattva drishti ke neele nishaanon ka peecha ek option. Meera Aryan ko pakad leti hai, lekin uski kahani sunti hai; Steel Falcon Ansh se nahi darta, jhukta hai. Meera teen din ka samay deti hai: saboot laao. **Cliffhanger:** Shanta Kaki gayab ho jaati hai.
+- **Status:** written
+- **Opening (continuation):** Ep 4 ki aakhri line se, deepstambh, shaam.
+- **Scenes:** (1) Aryan: Baba ko pata tha woh aayega, isliye us raat akele gaye. Steel Falcon jhapatta, Meera aati hai. (2) Ansh bukhaar mein bhi aage aata hai, gehri purani gurraahat; **Steel Falcon pankh failaakar Ansh ke aage sir jhukaata hai** (shaahi jeev ka pehla ishaara). (3) Falcon ke pankh mein neeli lau ka barf jaisa tukda (Ep 2 raat double ka peecha); tattva drishti se dikha; Meera kanoon ki wajah se mana, phir ijaazat; **tattva raakh (aag) + badhi sheetparni lep** se tukda nikla; cost: aadhi raakh khatam, aankhen jaleen, Ansh ka bukhaar badha. Meera: Falcon uske saath paida hua. (4) Aryan sab batata hai (Ansh ka janam-raaz chhodkar); Meera: Registry kitaab mein Raghu ke panne par Ansh wali pankti ki syaahi nayi; "मेरे पिता भी" (ruk jaati hai); **sauda: teen din, saboot, jo mile batao; ilaaj nahi dekha; jhooth nikla to khud Registry le jaungi.** (5 villain) Registry mein Vikrant: "वह Ash Cat आग पीता है"; Gajendra ki ajeeb muskaan, mez par kaale pathar ka tukda (mashaal kaanpti hai), "तो रघु इसे इतने साल से छिपाए बैठा था", "नींद का पत्थर तैयार करो। इस बार जल्दी।" Vikrant ko pehli baar pachhtava. (6) Tattva drishti toot-toot kar + Falcon ki madad se neele nishaan; Raghu ke ghar (Registry ki laal muhar) ke saamne Shanta Kaki ka ghar khaali, chulha garam, neela paala; padosi: "जैसे नींद में हों", "यही लड़का ले गया".
+- **Cliffhanger:** "शांता काकी गायब थीं। और पूरी गली ने उन्हें आखिरी बार आर्यन के साथ जाते देखा था।"
 
 ### Episode 6: गवाह जो गायब हो गई
-- Shanta Kaki ki talaash; doosre Aryan ke nishaan; shehar ke log Aryan par hamla karte hain. **Cliffhanger:** Shanta Kaki milti hai, behosh, aur uske haath mein ek tukda aaine ka.
+- Opening: Ep 5 ki aakhri line se (padosi ka ilzaam, Meera ka bharosa kaanpta hai; Aryan ko Meera ka bharosa wapas jeetna hai). Shanta Kaki ki talaash; doosre Aryan ke nishaan; shehar ke log Aryan par hamla karte hain. **Cliffhanger:** Shanta Kaki milti hai, behosh, aur uske haath mein ek tukda aaine ka.
 
 ### Episode 7: बिना शब्दों का भरोसा
 - Ansh ki tabiyat bigadti hai (Ember Bull ki aag zyada pee li thi). Aryan bina kisi faayde ke uska ilaaj karta hai, apne bukhaar ke bawajood. Bond ka pehla sachcha pal. **Cliffhanger:** Gajendra ka Iron Hound unki gandh pakad leta hai.

@@ -46,6 +46,12 @@ Avoided patterns: academy nahi, tournament arc nahi (Bond Day mela sirf Ep 1 ka 
 
 **तत्व राख ka asar (user decision, Ep 4):** Raakh mitti ka bhojan hai. Aag wali raakh sheetparni par giri, halki chamak, jhaadi do-teen ungli badhi, nayi kompalon ki nason mein laal-sunehri chamak, thandak kai guna tez. Bahut zyada nahi, sirf ek chutki ka asar. Aryan ne paudha jad samet aur bachi raakh patte mein rakh li. (Vaidya Haridas ki line: "राख मिट्टी का भोजन है।")
 
+**Creatures ka Ansh ke aage jhukna (Ep 5):** Steel Falcon ne pankh failaakar Ansh ke aage sir jhukaaya (kabhi kisi ke aage nahi jhukta). Creatures Ansh ki asliyat (Prism Lion, shaahi jeev) mehsoos karte hain; insaan nahi. Har baar nahi: sirf jab Ansh apna asli roop jhalkaaye (gurraahat, sunehri aankhen).
+
+**Neeli lau ka zakhm (Ep 5):** Neeli lau shareer ke andar barf jaisa tukda chhod sakti hai jo dheere dheere jamaata hai, bahar se dikhta nahi. Ilaaj: garmi andar (aag wali tattva raakh) + bahar thandak (sheetparni). Registry ke vaidya ise nahi dekh paaye.
+
+**Gajendra ka kaala pathar (Ep 5):** Gajendra ki mez par kaale pathar ka tukda; chhoone par mashaal ki lau kaanpti hai (neend ke pattharon se juda). Gajendra Ansh ke baare mein kuch jaanta hai: "तो रघु इसे इतने साल से छिपाए बैठा था"।
+
 **Territories (academy ke bahar):**
 | Territory | Laws | Dangers | Emotional stakes | Episodes |
 |---|---|---|---|---|
