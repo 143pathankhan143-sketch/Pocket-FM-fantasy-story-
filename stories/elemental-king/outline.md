@@ -9,8 +9,8 @@
 ## B. Act Plan
 | Act | Episodes | Naam | Location | Hero ka goal | Main conflict | Act payoff | Act-end hook |
 |---|---|---|---|---|---|---|---|
-| 1 | 1–10 | राख की पट्टी | दीपनगर | Qatl ke ilzaam se bachna, Ansh ko 7 raaton tak bachana | Registry + qatil ka chehra | Pehli lau (agni), 7vi raat Ansh bach jaata hai | Raghu Baba ki chhupi diary: "Ansh mere saath paida nahi hua tha" |
-| 2 | 11–25 | पुराना हिसाब | दीपनगर | Raghu ka sach aur qatil ka raasta | Gajendra, Vikrant, Meera ka peecha | Raghu Baba ka raaz, Meera ka bharosa, pehli earned jeet | Registry ka faisla: bond kaata jaayega. Gawah dwar khulta hai |
+| 1 | 1–10 | राख की पट्टी | दीपनगर | Qatl ke ilzaam se bachna, Ansh ko 7 raaton tak bachana | Registry + qatil ka chehra | Pehli lau (agni, Ep 8), pehli asli ladaai aur public hairaani (Ep 9–10), 7vi raat Ansh bach jaata hai | Raghu Baba ki chhupi diary: "Ansh mere saath paida nahi hua tha" |
+| 2 | 11–25 | पुराना हिसाब | दीपनगर, बंधन विद्यापीठ (Registry ka pinjra) | Raghu ka sach aur qatil ka raasta, Vidyapeeth mein tikna | Gajendra ki nigraani, Vikrant, Meera ka shak | तारा पत्थर par एक तारा; pravesh mukabla mein तीन तारे wale ko harana (Ep 13–15); Vikrant (चार तारे) se badla (Ep 20–24); Raghu Baba ka raaz, Meera ka bharosa | Registry ka faisla: bond kaata jaayega. Gawah dwar khulta hai |
 | 3 | 26–40 | जंगल की अदालत | हरितवन | Saabit karna ki Ansh ne khud chuna | Achal ka mukadma, creatures ka shak | Adaalat ki jeet, jal tattva, Achal ka samman | Gawah creature ki yaad: qatil aaine se aaya tha |
 | 4 | 41–55 | आईने का सौदा | आईना लोक | Doosre Aryan ka saamna | Senapati, pehchaan ghulna | Vayu tattva, doosre Aryan ka dard samajhna | Senapati Rani Nidra se milta hai |
 | 5 | 56–70 | सोए हुए जाग रहे हैं | स्वप्नदेश | Soye creatures ka sach | Rani Nidra ka badla vs insaanon ka zulm | Prithvi tattva, Registry ka sach public | Saare neend ke patthar ek raat jagenge |
@@ -21,7 +21,7 @@
 | Episodes | Major payoff | Next curiosity |
 |---|---|---|
 | 1–10 | Impossible bond, pehli lau, Ansh 7 raaton se bachta hai | Qatil Aryan jaisa kyun hai? |
-| 11–25 | Raghu ka raaz, Meera ka saath, pehli jeet | Ansh asal mein kya hai? |
+| 11–25 | Vidyapeeth, एक तारा se तीन तारे wale par jeet, Vikrant se badla, Raghu ka raaz, Meera ka saath | Ansh asal mein kya hai? |
 | 26–40 | Adaalat ki jeet, jal tattva | Aaine ke paar kaun hai? |
 | 41–55 | Doosre Aryan ka sach | Soye creatures kya chahte hain? |
 | 56–70 | Registry ka sach public | Kya saare patthar jaag jaayenge? |
@@ -63,7 +63,8 @@ Rhythm checks: [x] har episode naya danger/clue/choice [x] har 3–5 mini-payoff
 - **Cliffhanger:** "शांता काकी गायब थीं। और पूरी गली ने उन्हें आखिरी बार आर्यन के साथ जाते देखा था।"
 
 ### Episode 6: गवाह जो गायब हो गई
-- Opening: Ep 5 ki aakhri line se (padosi ka ilzaam, Meera ka bharosa kaanpta hai; Aryan ko Meera ka bharosa wapas jeetna hai). Shanta Kaki ki talaash; doosre Aryan ke nishaan; shehar ke log Aryan par hamla karte hain. **Cliffhanger:** Shanta Kaki milti hai, behosh, aur uske haath mein ek tukda aaine ka.
+- **Plan (approved):** Opening Ep 5 ki aakhri line se. (1) Meera khud gawah: "यह लड़का तब मेरे साथ था"। (2) Bheed ka gussa, Meera Registry aur "तीन तारे" ki dhamki deti hai (rank system ka pehla zikr), patthar Aryan ke kandhe par, Falcon bheed hataata hai, Aryan Baba ke ghar ki rasoi khidki se andar. (3) Ansh Baba ki kursi par; Shanta Kaki ki **Clay Sparrow** (neela paala, Bond sunn), raakh ke do kan; chidiya khud raasta dikhati hai; Aryan Ansh ke bukhaar ki wajah se tattva drishti mana karta hai. (4) शीशगरों की उजड़ी बस्ती, toote aaine, ek chehra pehle hila; Meera pahunchti hai; Vaidya samajh: neeli lau ke paas mann jam jaata hai. (5) Kaki behosh, zinda; mutthi mein aaine ka tukda; nishaan sahi taraf. **Cliffhanger:** "टुकड़े के अंदर वाला आर्यन धीरे से मुस्कुराया। आर्यन नहीं मुस्कुराया था।"
+- Purana note: Shanta Kaki ki talaash; doosre Aryan ke nishaan; shehar ke log Aryan par hamla karte hain. **Cliffhanger:** Shanta Kaki milti hai, behosh, aur uske haath mein ek tukda aaine ka.
 
 ### Episode 7: बिना शब्दों का भरोसा
 - Ansh ki tabiyat bigadti hai (Ember Bull ki aag zyada pee li thi). Aryan bina kisi faayde ke uska ilaaj karta hai, apne bukhaar ke bawajood. Bond ka pehla sachcha pal. **Cliffhanger:** Gajendra ka Iron Hound unki gandh pakad leta hai.

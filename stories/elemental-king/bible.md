@@ -20,7 +20,7 @@ Sample route (Reference 02) se farq:
 2. Kahani soul theft se nahi, guru ke qatl se shuru hoti hai, aur qatil hero ka hi aaina-roop (mirror double) hai.
 3. Pehli nayi duniya ek creature adaalat hai (courtroom drama), battle location nahi.
 4. Villain chori nahi karta: aaina-lok bachane ki majboori aur soye creatures ka badla, do alag motivations.
-Avoided patterns: academy nahi, tournament arc nahi (Bond Day mela sirf Ep 1 ka setting), dragon/wolf main creature nahi, power cost memory loss nahi, chosen-one prophecy nahi (power earned hai, consent se milti hai).
+Avoided patterns: generic magic-school academy nahi (user decision: academy aayegi, lekin sirf Registry ka "sone ka pinjra" roop mein, Ep 11–25, dekho §2 बंधन विद्यापीठ), tournament arc nahi (Bond Day mela sirf Ep 1 ka setting), dragon/wolf main creature nahi, power cost memory loss nahi, chosen-one prophecy nahi (power earned hai, consent se milti hai).
 
 ## 2. World
 
@@ -51,6 +51,31 @@ Avoided patterns: academy nahi, tournament arc nahi (Bond Day mela sirf Ep 1 ka 
 **Neeli lau ka zakhm (Ep 5):** Neeli lau shareer ke andar barf jaisa tukda chhod sakti hai jo dheere dheere jamaata hai, bahar se dikhta nahi. Ilaaj: garmi andar (aag wali tattva raakh) + bahar thandak (sheetparni). Registry ke vaidya ise nahi dekh paaye.
 
 **Gajendra ka kaala pathar (Ep 5):** Gajendra ki mez par kaale pathar ka tukda; chhoone par mashaal ki lau kaanpti hai (neend ke pattharon se juda). Gajendra Ansh ke baare mein kuch jaanta hai: "तो रघु इसे इतने साल से छिपाए बैठा था"।
+
+**तारा रैंक (user decision):** Bond Registry har insaan ko **तारा पत्थर** se naapti hai: एक तारा se सात तारे tak. Patthar sirf **janam wala Bond** naapta hai, isliye Ansh ki "pee kar li gayi" taakat use dikhti hi nahi (log Aryan ko hamesha kam aankenge).
+| Rank | Kaun |
+|---|---|
+| शून्य (koi rank nahi) | Dud. **आर्यन abhi yahi hai** |
+| एक या दो तारे | Aam 19–20 saal ka naujawan; Ash Cat ko Registry hamesha एक तारा maanti hai |
+| तीन तारे | **मीरा** (Steel Falcon), apni umar mein tez |
+| चार तारे | **विक्रांत** (Ember Bull) |
+| पाँच तारे | Vidyapeeth ke acharya / ooncha sipahi |
+| छह तारे | **अधिकारी गजेंद्र** (Iron Hound) |
+| सात तारे | Shehar mein ek ya do, lagbhag kahani jaise |
+**Upset rule:** Aryan apne se do taare upar walon ko hara sakta hai, lekin sirf strategy se (tattva drishti se kamzori, Ansh ka element peena, Vaidya gyaan, lau sirf aakhri vaar) aur har badi jeet ke baad keemat (barf jaisi thand, gir padna, lagaatar do ladaai nahi).
+
+**बंधन विद्यापीठ (Academy, user decision, Ep 11–25):** Registry ki academy. Kanoon: har naya Bond Registry ki nigraani mein training lega. Gajendra Aryan ko jaan-boojhkar bhejta hai taaki Ansh hamesha uski nazar mein rahe: Aryan ke liye **sone ka pinjra**, sapnon ka school nahi. Wahan: Meera (trainee guide), Vikrant (student), Vaidya wing ("Dud nahi aa sakta"; Aryan chupke se seekhta hai), Registry ke chhupe raaz (Baba ke qatl aur neend ke pattharon ke clue), Rasved ka pehla panna. Academy sirf ek hissa hai; Ep 25 mein nikaala/mukadma, phir Haritvan (duniya academy ke bahar badhti hai).
+
+### Aryan ka power aur fight roadmap (user approved)
+| Episode | Kya |
+|---|---|
+| 6–7 | Ladne wali taakat nahi: tattva drishti, raakh, dimaag; Ansh beemar, Bond pakka |
+| **8** | **Pehli shakti: haath mein aag ki lau**; cost: badan barf jaisa thanda |
+| 9–10 | **Pehli asli ladaai**: saatvi raat Registry mein lau + Ansh se neend ke patthar ko harana, sabke saamne; log hairaan (Dud ke haath mein aag) |
+| 11–12 | Bond majboori mein darj; तारा पत्थर ek pal sunehra chamakta hai, phir sirf **एक तारा**; sab hanste hain; Vidyapeeth bheja jaata hai |
+| 13–15 | **Pravesh mukabla:** एक तारा Aryan vs **तीन तारे** student, Aryan jeetta hai (do taare upar) |
+| 20–24 | **Badla:** Aryan vs Vikrant (चार तारे) |
+| 25 | Vidyapeeth se nikaala, mukadma, gawah dwar, Haritvan |
 
 **Territories (academy ke bahar):**
 | Territory | Laws | Dangers | Emotional stakes | Episodes |
@@ -172,6 +197,8 @@ Rule: koi achanak jhatka nahi. Har nayi cheez ka sabab (training, guru, galti, m
 | Seal | नींद का पत्थर / नींद के पत्थर | — |
 | Tattva | अग्नि, जल, वायु, पृथ्वी, आकाश (narration mein आग, पानी, हवा, मिट्टी bhi chalega) | — |
 | Realms | हरितवन, आईना लोक, स्वप्नदेश | — |
+| Rank | तारा, तारा पत्थर; शून्य, एक तारा … सात तारे | Registry ki ranking |
+| Academy | बंधन विद्यापीठ | Registry ki academy (Ep 11–25) |
 | Healers | वैद्य सभा; शिष्य, वैद्य, रसवैद्य, रसाचार्य, महारसाचार्य | Vaidya aur Alchemist ki sanstha aur pad |
 | Alchemy cheez | तत्व राख | Ansh ke tattva peene ke baad jhadti raakh |
 | Aryan ke purane maalik | वैद्य हरिदास | Jinki dukaan mein Aryan jadi-booti peesta tha |
