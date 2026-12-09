@@ -52,6 +52,14 @@ Avoided patterns: generic magic-school academy nahi (user decision: academy aaye
 
 **Gajendra ka kaala pathar (Ep 5):** Gajendra ki mez par kaale pathar ka tukda; chhoone par mashaal ki lau kaanpti hai (neend ke pattharon se juda). Gajendra Ansh ke baare mein kuch jaanta hai: "तो रघु इसे इतने साल से छिपाए बैठा था"।
 
+**नीली लौ का मन जमाना (Ep 6):** Neeli lau ki thand haddiyon tak pahunche toh pehle soch ko sulaati hai, phir saans ko (Haridas ki seekh). Paas jaane par insaan "neend mein jaise" chalne lagta hai, Creatures bhi sust. Ilaaj: garmi. Ep 6 mein Ansh ka bukhaar hi Aryan aur Meera ki "ikloti aag" bana. Isi wajah se Shanta Kaki bina kuch kahe chali gayi.
+
+**शीशगरों की उजड़ी बस्ती (Ep 6):** Deepnagar ke poorvi kinaare par; yahan shehar ke aaine aur laltenon ke sheeshe bante the. Bees saal pehle ek hi raat mein saare sheeshgar saamaan chhodkar chale gaye, koi nahi jaanta kyun. Bachche kehte hain "yahan ke aaine raat mein jaagte hain". Doosre Aryan ka thikana/raasta (Aaina Lok seed). Payoff: Act 4 (41–55).
+
+**आईने का टुकड़ा (Ep 6):** Shanta Kaki ki mutthi mein mila. Usmein Aryan ka chehra, lekin nishaan ulti taraf nahi (aaine ka niyam toota); andar wala Aryan khud muskuraya. Yaani doosra Aryan aaino ke andar se dekh sakta hai.
+
+**Clay Sparrow (Ep 6):** Shanta Kaki ki Soul Creature, geeli mitti jaise bhoore pankh, kachche ghade jaisi daraarein. Neele paale se lagbhag jam gayi thi; Aryan ne tattva raakh ke do kan se bachaya. Apni Bond dor mehsoos karke raasta dikhaya.
+
 **तारा रैंक (user decision):** Bond Registry har insaan ko **तारा पत्थर** se naapti hai: एक तारा se सात तारे tak. Patthar sirf **janam wala Bond** naapta hai, isliye Ansh ki "pee kar li gayi" taakat use dikhti hi nahi (log Aryan ko hamesha kam aankenge).
 | Rank | Kaun |
 |---|---|
