@@ -63,14 +63,14 @@ Rhythm checks: [x] har episode naya danger/clue/choice [x] har 3–5 mini-payoff
 - **Cliffhanger:** "शांता काकी गायब थीं। और पूरी गली ने उन्हें आखिरी बार आर्यन के साथ जाते देखा था।"
 
 ### Episode 6: गवाह जो गायब हो गई
-- **Plan (approved):** Opening Ep 5 ki aakhri line se. (1) Meera khud gawah: "यह लड़का तब मेरे साथ था"। (2) Bheed ka gussa, Meera Registry aur "तीन तारे" ki dhamki deti hai (rank system ka pehla zikr), patthar Aryan ke kandhe par, Falcon bheed hataata hai, Aryan Baba ke ghar ki rasoi khidki se andar. (3) Ansh Baba ki kursi par; Shanta Kaki ki **Clay Sparrow** (neela paala, Bond sunn), raakh ke do kan; chidiya khud raasta dikhati hai; Aryan Ansh ke bukhaar ki wajah se tattva drishti mana karta hai. (4) शीशगरों की उजड़ी बस्ती, toote aaine, ek chehra pehle hila; Meera pahunchti hai; Vaidya samajh: neeli lau ke paas mann jam jaata hai. (5) Kaki behosh, zinda; mutthi mein aaine ka tukda; nishaan sahi taraf. **Cliffhanger:** "टुकड़े के अंदर वाला आर्यन धीरे से मुस्कुराया। आर्यन नहीं मुस्कुराया था।"
+- **Plan (approved):** Opening Ep 5 ki aakhri line se. (1) Meera khud gawah: "यह लड़का तब मेरे साथ था"। (2) Bheed ka gussa, Meera Registry ki vardi ka rob dikhati hai (rank ka zikr NAHI; तारा system pehli baar Ep 8 mein Gajendra ke saath), patthar Aryan ke kandhe par, Falcon bheed hataata hai, Aryan Baba ke ghar ki rasoi khidki se andar. (3) Ansh Baba ki kursi par; Shanta Kaki ki **Clay Sparrow** (neela paala, Bond sunn), raakh ke do kan; chidiya khud raasta dikhati hai; Aryan Ansh ke bukhaar ki wajah se tattva drishti mana karta hai. (4) शीशगरों की उजड़ी बस्ती, toote aaine, ek chehra pehle hila; Meera pahunchti hai; Vaidya samajh: neeli lau ke paas mann jam jaata hai. (5) Kaki behosh, zinda; mutthi mein aaine ka tukda; nishaan sahi taraf. **Cliffhanger:** "टुकड़े के अंदर वाला आर्यन धीरे से मुस्कुराया। आर्यन नहीं मुस्कुराया था।"
 - Purana note: Shanta Kaki ki talaash; doosre Aryan ke nishaan; shehar ke log Aryan par hamla karte hain. **Cliffhanger:** Shanta Kaki milti hai, behosh, aur uske haath mein ek tukda aaine ka.
 
 ### Episode 7: बिना शब्दों का भरोसा
 - Ansh ki tabiyat bigadti hai (Ember Bull ki aag zyada pee li thi). Aryan bina kisi faayde ke uska ilaaj karta hai, apne bukhaar ke bawajood. Bond ka pehla sachcha pal. **Cliffhanger:** Gajendra ka Iron Hound unki gandh pakad leta hai.
 
 ### Episode 8: पहली लौ
-- Registry ka ghera. Ansh apni marzi se Aryan ko pehli shakti deta hai: haath par chhoti si lau. Aryan bachkar nikalta hai lekin badan barf jaisa thanda pad jaata hai (pehla cost). **Payoff:** First power. **Cliffhanger:** Meera ne sab dekh liya.
+- Registry ka ghera. **Gajendra se aamne-saamne: pehli baar तारा rank system ka reveal, Gajendra छह तारे wala** (user decision). Ansh apni marzi se Aryan ko pehli shakti deta hai: haath par chhoti si lau. Aryan bachkar nikalta hai lekin badan barf jaisa thanda pad jaata hai (pehla cost). **Payoff:** First power. **Cliffhanger:** Meera ne sab dekh liya.
 
 ### Episode 9: छठी रात
 - Sirf ek raat baaki. Kanoon ke hisaab se Ansh ka bond Registry mein darj na hua toh bhi use sula diya jaayega. Aryan ek khatarnak faisla leta hai: khud Registry jaayega. **Cliffhanger:** Registry ke andar Gajendra Ansh ko neend ke patthar ke saamne rakhta hai.

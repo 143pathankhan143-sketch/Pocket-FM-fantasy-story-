@@ -62,6 +62,8 @@ Avoided patterns: generic magic-school academy nahi (user decision: academy aaye
 | पाँच तारे | Vidyapeeth ke acharya / ooncha sipahi |
 | छह तारे | **अधिकारी गजेंद्र** (Iron Hound) |
 | सात तारे | Shehar mein ek ya do, lagbhag kahani jaise |
+**Reveal rule (user decision):** Story mein tab tak kisi ki bhi rank (Meera, Vikrant, koi bhi) ya तारा system ka zikr **nahi** hoga, jab tak Gajendra saamne aakar **छह तारे** wala nahi dikhta. Pehla reveal: Ep 8 (Registry ka ghera, Gajendra se aamne-saamne). Meera aur Vikrant ki rank uske baad zaroorat par (lagbhag Ep 11–12, Vidyapeeth).
+**Source note:** तारा system original hai (reference documents mein sirf "lowest rank / lowest-ranked trainee" ka general idea hai; star system nahi). Documents ka 5-level power ladder (Soul Sensing → Exceptional Bond) hero ki growth hai, public rank nahi.
 **Upset rule:** Aryan apne se do taare upar walon ko hara sakta hai, lekin sirf strategy se (tattva drishti se kamzori, Ansh ka element peena, Vaidya gyaan, lau sirf aakhri vaar) aur har badi jeet ke baad keemat (barf jaisi thand, gir padna, lagaatar do ladaai nahi).
 
 **बंधन विद्यापीठ (Academy, user decision, Ep 11–25):** Registry ki academy. Kanoon: har naya Bond Registry ki nigraani mein training lega. Gajendra Aryan ko jaan-boojhkar bhejta hai taaki Ansh hamesha uski nazar mein rahe: Aryan ke liye **sone ka pinjra**, sapnon ka school nahi. Wahan: Meera (trainee guide), Vikrant (student), Vaidya wing ("Dud nahi aa sakta"; Aryan chupke se seekhta hai), Registry ke chhupe raaz (Baba ke qatl aur neend ke pattharon ke clue), Rasved ka pehla panna. Academy sirf ek hissa hai; Ep 25 mein nikaala/mukadma, phir Haritvan (duniya academy ke bahar badhti hai).
