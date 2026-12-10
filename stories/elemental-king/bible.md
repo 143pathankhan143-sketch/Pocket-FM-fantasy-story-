@@ -50,7 +50,18 @@ Avoided patterns: generic magic-school academy nahi (user decision: academy aaye
 - **Aankh par pehli pratikriya (user decision):** aatma bahar aate hi aankh dekh leti hai, lekin **zor se kuch nahi kehti.** Sirf uske mann mein (narration mein uska vichaar): "यह आँख यहाँ कैसे? इसने हमारी जिंदगी बर्बाद कर दी है।" Listener jaanta hai, Aryan nahi. Phir aatma ek-do din Aryan ke saath rehkar use chupchaap parakhti hai (kya yeh ladka aankh walon mein se hai?). Kabhi "kahan se aayi" jaisa sawaal nahi.
 - **Baba ka aankh se rishta:** abhi sirf shak. Aage tay hoga (user decision).
 - Aatmaayein garam roshni mein dikhti hain; neeli thand mein mand. Sirf gyaan deti hain, ladti nahi, shakti nahi deti (natural growth rule).
-- **Proposed (user ki approval baaki):** paanch tattva ke paanch joडे (har jodi tab niklegi jab Aryan Bond ke zariye us tattva tak pahunche) (Agni: आचार्य भस्मदेव, pehle Guruji, Ep 11 ke aas paas; Jal; Vayu; Prithvi: ziddi/gussail; Aakash). Naam aur Creatures abhi tay nahi. Aryan ke teen raaste (वैद्य मार्ग, रस मार्ग, बंधन मार्ग), khaas vidya "तत्व बंध", pehli seekh "साँस की लौ".
+- **Paanch guru (user approved "ok"):** har jodi tab niklegi jab Aryan Bond ke zariye us tattva tak pahunche.
+| Tattva | Guru (purush) | Mizaaj | Prachin, vilupt Creature | Kab |
+|---|---|---|---|---|
+| अग्नि | आचार्य भस्मदेव | Boodhe, taane, dil ke narm; pehle Guruji | Cinder Owl (raakh ke pankh) | ~Ep 11 |
+| जल | आचार्य सागरनाथ | Shaant, dheere bolne wale | Abyss Turtle | 26–40 |
+| वायु | आचार्य पवनदत्त | Chulbule, ek jagah na tikne wale | Storm Hare | 41–55 |
+| पृथ्वी | आचार्य शिलानाथ | Ziddi aur gussail, bure nahi | Granite Mammoth | 56–70 |
+| आकाश | मौन आचार्य | Bahut kam bolte, rahasyamay | Void Serpent | 71–100 |
+
+**Aryan ki shaktiyan (user approved):** teen raaste: **वैद्य मार्ग** (tattva drishti se tattva dekhna aur bigda tattva theek karna), **रस मार्ग** (tattva raakh se ras/bhasm/dawa, paudhon ki taakat), **बंधन मार्ग** (jo tattva Ansh peeta hai, Aryan haathon se barat-ta hai; Ep 8 pehli lau). Ansh tattva peeta hai; Aryan tattva samajhta, sudharta aur barat-ta hai.
+- **तत्व बंध (signature):** tattva drishti se dushman Creature ke tattva ka bahaav dekhkar, ras mein dooba sparsh/sui lagakar kuch saanson ke liye tattva band. Seema: bilkul paas jaana, kuch saans, ek Creature par din mein ek baar, aankhon par zor.
+- **Guru seekh roadmap:** Ep 11–12 "साँस की लौ" (lau 1 se 3 saans, thand sirf kanpkanpi; observe ke do din ke baad), 12–14 "ऊष्मा रस" (neeli lau ki thand/mann jamne ka ilaaj; har boond mein raakh), 13–15 tattva bandh shuru + pravesh mukabla jeet, 20–24 Ember Bull ki aag aakar dekar lautana (Vikrant), 26–40 jal: zehar/jalan kheenchna, gawah Creature ka ilaaj, 41–55 vayu: chhini saans lautana, 56–70 prithvi: jadein jagana, neend ke patthar dheere kholna, 71–100 aakash: ek dhadkan, sabka ilaaj. Har seekh ki keemat.
 
 **अंश के सुनहरे मोती वाले आँसू (user decision, SECRET canon):** Ansh ne apni zindagi mein **kabhi nahi roya tha**; Ep 3 (Raghu ke gham mein) uske pehle aansu hain, jo gehre sunehri motiyon mein badle (saat moti; Aryan ke gale ki thaili mein). **Yeh "pehli baar" wali baat story mein abhi khulkar nahi batani.** Dobara aansu-moti sirf kisi bahut bade emotional pal mein (rare, user ki marzi se). Raghu Baba ki kahani: "जब किसी के आँसू मोती बन जाएँ… उसे कभी छोड़ना मत।" Moti bahut keemti hain (alchemy/rasved se juda payoff baad mein); raaz khula toh log Ansh ke peeche padenge. Ansh ko zabardasti rulaya nahi ja sakta.
 
