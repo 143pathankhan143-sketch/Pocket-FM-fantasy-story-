@@ -87,6 +87,8 @@ Avoided patterns: generic magic-school academy nahi (user decision: academy aaye
 
 **Clay Sparrow (Ep 6):** Shanta Kaki ki Soul Creature, geeli mitti jaise bhoore pankh, kachche ghade jaisi daraarein. Neele paale se lagbhag jam gayi thi; Aryan ne tattva raakh ke do kan se bachaya. Apni Bond dor mehsoos karke raasta dikhaya.
 
+**तत्व रोग का उल्टा इलाज (Ep 7):** Falcon mein thand band thi to garmi daali; Ansh mein zaroorat se zyada aag band thi to use saans se dheere bahar nikaala (tattva drishti wali saans-dhadkan vidhi ka naya istemaal: dekhne ke bajaye raah dikhana). Chingariyan girkar thandi hone par tattva raakh banti hain (do chutki, raat bhar ki mehnat). Bond ka pehla bharosa: dor se dard nahi, garmahat.
+
 **तारा रैंक (user decision):** Bond Registry har insaan ko **तारा पत्थर** se naapti hai: एक तारा se सात तारे tak. Patthar sirf **janam wala Bond** naapta hai, isliye Ansh ki "pee kar li gayi" taakat use dikhti hi nahi (log Aryan ko hamesha kam aankenge).
 | Rank | Kaun |
 |---|---|
