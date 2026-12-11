@@ -48,6 +48,8 @@ Avoided patterns: generic magic-school academy nahi (user decision: academy aaye
 - **Creature saath nahi nikalta:** insaan ki aatma bahar aati hai, uska Creature mohar ke andar **soya** reh jaata hai. **Sirf uska apna insaan hi use jaga sakta hai.** Har aatma ka pehla maqsad: apne Creature ko jagana.
 - **Saare Creatures prachin aur ab vilupt prajatiyon ke** (aaj ki duniya mein koi aisa jeev nahi; jagne par Registry/duniya ke liye bada raaz).
 - **Aankh par pehli pratikriya (user decision):** aatma bahar aate hi aankh dekh leti hai, lekin **zor se kuch nahi kehti.** Sirf uske mann mein (narration mein uska vichaar): "यह आँख यहाँ कैसे? इसने हमारी जिंदगी बर्बाद कर दी है।" Listener jaanta hai, Aryan nahi. Phir aatma ek-do din Aryan ke saath rehkar use chupchaap parakhti hai (kya yeh ladka aankh walon mein se hai?). Kabhi "kahan se aayi" jaisa sawaal nahi.
+- **Ansh ko dekhkar guru ka chaunkna (user decision):** jab pehli boodhi aatma bahar aaye, woh Ansh ko dekhkar chaunk jaaye, aur **sirf mann mein** sochey: "इतना प्राचीन जीव इस लड़के के पास कैसे?" Zor se kuch nahi kehti. (Aankh wala vichaar aur yeh vichaar, dono mann mein.)
+- **Ansh ko gurrahat jaani pehchaani (user decision, Ep 7):** kitaab ke andar soye Creature ki gurrahat sunkar Ansh sirf itna kehta hai: "शायद मैं इस गुर्राहट को पहचानता हूँ।" (Ansh ke prachin hone ka ishaara; kis Creature ki gurrahat thi, baad mein tay.)
 - **Baba ka aankh se rishta:** abhi sirf shak. Aage tay hoga (user decision).
 - Aatmaayein garam roshni mein dikhti hain; neeli thand mein mand. Sirf gyaan deti hain, ladti nahi, shakti nahi deti (natural growth rule).
 - **Paanch guru (user approved "ok"):** har jodi tab niklegi jab Aryan Bond ke zariye us tattva tak pahunche.
